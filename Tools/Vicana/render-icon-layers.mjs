@@ -1,0 +1,12 @@
+import fs from 'node:fs/promises';
+import { createRequire } from 'node:module';
+const require = createRequire('C:/Users/Administrator/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/package.json');
+const sharp = require('sharp');
+const source = await fs.readFile('Assets/Vicana/ThirdParty/Moon-Lorc.svg', 'utf8');
+const moonPath = source.match(/<path fill="#fff"[^>]*\/>/)[0];
+const foreground = `<svg xmlns="http://www.w3.org/2000/svg" width="432" height="432" viewBox="0 0 432 432"><g transform="translate(72 72) scale(0.5625)">${moonPath}</g></svg>`;
+const background = '<svg xmlns="http://www.w3.org/2000/svg" width="432" height="432"><rect width="432" height="432" fill="#000"/></svg>';
+await fs.writeFile('Assets/Vicana/ThirdParty/Moon-Adaptive-Foreground.svg', foreground);
+await sharp(Buffer.from(foreground)).png().toFile('Assets/Vicana/Art/MoonAdaptiveForeground.png');
+await sharp(Buffer.from(background)).png().toFile('Assets/Vicana/Art/MoonAdaptiveBackground.png');
+console.log('Rendered adaptive icon layers from the downloaded Lorc vector.');

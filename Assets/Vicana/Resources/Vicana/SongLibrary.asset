@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9c2eb06fca0a20c4b812e8ee6f840d26, type: 3}
+  m_Name: SongLibrary
+  m_EditorClassIdentifier: 
+  songs:
+  - title: "\u6708"
+    author: Guiano
+    singer: "\u661F\u754C"
+    chart: {fileID: 11400000, guid: 43c4b0bd21b443ea9066b31852a7cc1b, type: 2}
+    easy: {fileID: 11400000, guid: e63ba3b6a71111d419f0ed2af106b840, type: 2}
+    normal: {fileID: 11400000, guid: 2a0a97600da914d448255ec69138be18, type: 2}
+    levels: 01000000060000000a000000
+    background: {fileID: 2800000, guid: 4b9410f99e65a1f4484bf652efa2abe4, type: 3}
+    thumbnail: {fileID: 2800000, guid: e9fd42142ba811249822a9a9f8f3d126, type: 3}
+  - title: "\u4EEE\u60F3\u5E02\u6C11"
+    author: "\u30B8\u30DF\u30FC\u30B5\u30E0P"
+    singer: "\u5DE1\u97F3\u30EB\u30AB"
+    chart: {fileID: 11400000, guid: f02473a5df17ab145bca9337af53254a, type: 2}
+    easy: {fileID: 11400000, guid: a4f195915a42c40438ac5b23f5556bb0, type: 2}
+    normal: {fileID: 11400000, guid: ec922ad950b74534bae81f50ac6495fb, type: 2}
+    levels: 02000000060000000b000000
+    background: {fileID: 2800000, guid: 18458c0e7b1d09b44949e39d58db02de, type: 3}
+    thumbnail: {fileID: 2800000, guid: d559ef767ad3dcd4c9b565990dfc0489, type: 3}
+  - title: LUVORATORRRRRY!
+    author: Giga
+    singer: "GUMI/\u93E1\u97F3\u30EA\u30F3"
+    chart: {fileID: 11400000, guid: f468798c0203a2b449391288517ef407, type: 2}
+    easy: {fileID: 11400000, guid: dd9adbf4c9fdfb642be1abf1b3417a5e, type: 2}
+    normal: {fileID: 11400000, guid: c2f725a5babcdff43b0e9da5e7f297b8, type: 2}
+    levels: 03000000070000000c000000
+    background: {fileID: 2800000, guid: f276c4fa81be95741b7fda7699907b75, type: 3}
+    thumbnail: {fileID: 2800000, guid: fee3c09e5f089a147ad579f7aa6881c9, type: 3}
+  - title: "\u306B\u3085\u30FC\uFF01\u652F\u914D\u8005\u306E\u30AD\u30E3\u30ED\u30EB"
+    author: "\u85E4\u539F\u30CF\u30AC\u30CD"
+    singer: "\u91CC\u77F3\u30E6\u30AB"
+    chart: {fileID: 11400000, guid: d61c8cc45d906f143ae7411ed8c588c0, type: 2}
+    easy: {fileID: 11400000, guid: f5048d2f20700644b8e297b47fc348b6, type: 2}
+    normal: {fileID: 11400000, guid: 50daf0f033e1b5e49a9281de644d809d, type: 2}
+    levels: 04000000070000000d000000
+    background: {fileID: 2800000, guid: d781bfaf43d749c428aae5cb9977de97, type: 3}
+    thumbnail: {fileID: 2800000, guid: 260d098b4a9f3d145a23565f28211d7d, type: 3}
+  - title: "\u7C60\u5973\u7C60\u5973"
+    author: ANGL
+    singer: VY1
+    chart: {fileID: 11400000, guid: f5b897b8c1d604c4eb2086f157b8911c, type: 2}
+    easy: {fileID: 11400000, guid: fe33ac25d697892499824475405b5a5b, type: 2}
+    normal: {fileID: 11400000, guid: 16049da952a6054489dae3e085f06dd0, type: 2}
+    levels: 05000000080000000e000000
+    background: {fileID: 2800000, guid: 8fc90788fff977c42a598381f57c2a70, type: 3}
+    thumbnail: {fileID: 2800000, guid: 43a14088f0a326a409bec0a5c8b06edc, type: 3}
+  - title: "\u30D2\u30A6\u30DE\u30CE\u30A4\u30C9\u30BA\u30D2\u30A6\u30DE\u30CB\u30BA\u30E0"
+    author: "\u30C4\u30DF\u30AD"
+    singer: "\u521D\u97F3\u30DF\u30AF"
+    chart: {fileID: 11400000, guid: 5a5bc50d265c3c043945c927a83fb5b9, type: 2}
+    easy: {fileID: 11400000, guid: 46f074de4ac9b9b408f9e59b189b18b8, type: 2}
+    normal: {fileID: 11400000, guid: 1ccc11afadb4d114ea6ba117fc0f0c13, type: 2}
+    levels: 06000000090000000f000000
+    background: {fileID: 2800000, guid: 395858907c119c44bb2856197a56e69b, type: 3}
+    thumbnail: {fileID: 2800000, guid: 16ac5ce1855435f4da4ef050eac45052, type: 3}

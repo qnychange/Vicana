@@ -1,0 +1,6 @@
+{
+  "name": "Vicana.Tests.Editor",
+  "references": ["Vicana.Runtime", "com.bennykok.rgs.runtime", "com.bennykok.rgs.editor"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

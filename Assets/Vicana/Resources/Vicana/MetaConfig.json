@@ -1,0 +1,1808 @@
+{
+  "stats": [
+    {
+      "rarity": 0,
+      "levels": [
+        {
+          "hp": 100,
+          "power": 100,
+          "cost": 50
+        },
+        {
+          "hp": 103,
+          "power": 105,
+          "cost": 55
+        },
+        {
+          "hp": 105,
+          "power": 110,
+          "cost": 60
+        },
+        {
+          "hp": 108,
+          "power": 115,
+          "cost": 65
+        },
+        {
+          "hp": 110,
+          "power": 120,
+          "cost": 70
+        },
+        {
+          "hp": 113,
+          "power": 125,
+          "cost": 75
+        },
+        {
+          "hp": 115,
+          "power": 130,
+          "cost": 80
+        },
+        {
+          "hp": 118,
+          "power": 135,
+          "cost": 85
+        },
+        {
+          "hp": 121,
+          "power": 140,
+          "cost": 90
+        },
+        {
+          "hp": 123,
+          "power": 145,
+          "cost": 95
+        },
+        {
+          "hp": 126,
+          "power": 150,
+          "cost": 100
+        },
+        {
+          "hp": 128,
+          "power": 155,
+          "cost": 105
+        },
+        {
+          "hp": 131,
+          "power": 160,
+          "cost": 110
+        },
+        {
+          "hp": 133,
+          "power": 165,
+          "cost": 115
+        },
+        {
+          "hp": 136,
+          "power": 170,
+          "cost": 120
+        },
+        {
+          "hp": 138,
+          "power": 175,
+          "cost": 125
+        },
+        {
+          "hp": 141,
+          "power": 180,
+          "cost": 130
+        },
+        {
+          "hp": 144,
+          "power": 185,
+          "cost": 135
+        },
+        {
+          "hp": 146,
+          "power": 190,
+          "cost": 140
+        },
+        {
+          "hp": 149,
+          "power": 195,
+          "cost": 145
+        },
+        {
+          "hp": 151,
+          "power": 200,
+          "cost": 150
+        },
+        {
+          "hp": 154,
+          "power": 205,
+          "cost": 155
+        },
+        {
+          "hp": 156,
+          "power": 210,
+          "cost": 160
+        },
+        {
+          "hp": 159,
+          "power": 215,
+          "cost": 165
+        },
+        {
+          "hp": 162,
+          "power": 220,
+          "cost": 170
+        },
+        {
+          "hp": 164,
+          "power": 225,
+          "cost": 175
+        },
+        {
+          "hp": 167,
+          "power": 230,
+          "cost": 180
+        },
+        {
+          "hp": 169,
+          "power": 235,
+          "cost": 185
+        },
+        {
+          "hp": 172,
+          "power": 240,
+          "cost": 190
+        },
+        {
+          "hp": 174,
+          "power": 245,
+          "cost": 195
+        },
+        {
+          "hp": 177,
+          "power": 250,
+          "cost": 200
+        },
+        {
+          "hp": 179,
+          "power": 255,
+          "cost": 205
+        },
+        {
+          "hp": 182,
+          "power": 260,
+          "cost": 210
+        },
+        {
+          "hp": 185,
+          "power": 265,
+          "cost": 215
+        },
+        {
+          "hp": 187,
+          "power": 270,
+          "cost": 220
+        },
+        {
+          "hp": 190,
+          "power": 275,
+          "cost": 225
+        },
+        {
+          "hp": 192,
+          "power": 280,
+          "cost": 230
+        },
+        {
+          "hp": 195,
+          "power": 285,
+          "cost": 235
+        },
+        {
+          "hp": 197,
+          "power": 290,
+          "cost": 240
+        },
+        {
+          "hp": 200,
+          "power": 295,
+          "cost": 0
+        }
+      ]
+    },
+    {
+      "rarity": 1,
+      "levels": [
+        {
+          "hp": 120,
+          "power": 120,
+          "cost": 50
+        },
+        {
+          "hp": 123,
+          "power": 125,
+          "cost": 55
+        },
+        {
+          "hp": 126,
+          "power": 130,
+          "cost": 60
+        },
+        {
+          "hp": 129,
+          "power": 135,
+          "cost": 65
+        },
+        {
+          "hp": 132,
+          "power": 140,
+          "cost": 70
+        },
+        {
+          "hp": 135,
+          "power": 145,
+          "cost": 75
+        },
+        {
+          "hp": 138,
+          "power": 150,
+          "cost": 80
+        },
+        {
+          "hp": 142,
+          "power": 155,
+          "cost": 85
+        },
+        {
+          "hp": 145,
+          "power": 160,
+          "cost": 90
+        },
+        {
+          "hp": 148,
+          "power": 165,
+          "cost": 95
+        },
+        {
+          "hp": 151,
+          "power": 170,
+          "cost": 100
+        },
+        {
+          "hp": 154,
+          "power": 175,
+          "cost": 105
+        },
+        {
+          "hp": 157,
+          "power": 180,
+          "cost": 110
+        },
+        {
+          "hp": 160,
+          "power": 185,
+          "cost": 115
+        },
+        {
+          "hp": 163,
+          "power": 190,
+          "cost": 120
+        },
+        {
+          "hp": 166,
+          "power": 195,
+          "cost": 125
+        },
+        {
+          "hp": 169,
+          "power": 200,
+          "cost": 130
+        },
+        {
+          "hp": 172,
+          "power": 205,
+          "cost": 135
+        },
+        {
+          "hp": 175,
+          "power": 210,
+          "cost": 140
+        },
+        {
+          "hp": 178,
+          "power": 215,
+          "cost": 145
+        },
+        {
+          "hp": 182,
+          "power": 220,
+          "cost": 150
+        },
+        {
+          "hp": 185,
+          "power": 225,
+          "cost": 155
+        },
+        {
+          "hp": 188,
+          "power": 230,
+          "cost": 160
+        },
+        {
+          "hp": 191,
+          "power": 235,
+          "cost": 165
+        },
+        {
+          "hp": 194,
+          "power": 240,
+          "cost": 170
+        },
+        {
+          "hp": 197,
+          "power": 245,
+          "cost": 175
+        },
+        {
+          "hp": 200,
+          "power": 250,
+          "cost": 180
+        },
+        {
+          "hp": 203,
+          "power": 255,
+          "cost": 185
+        },
+        {
+          "hp": 206,
+          "power": 260,
+          "cost": 190
+        },
+        {
+          "hp": 209,
+          "power": 265,
+          "cost": 195
+        },
+        {
+          "hp": 212,
+          "power": 270,
+          "cost": 200
+        },
+        {
+          "hp": 215,
+          "power": 275,
+          "cost": 205
+        },
+        {
+          "hp": 218,
+          "power": 280,
+          "cost": 210
+        },
+        {
+          "hp": 222,
+          "power": 285,
+          "cost": 215
+        },
+        {
+          "hp": 225,
+          "power": 290,
+          "cost": 220
+        },
+        {
+          "hp": 228,
+          "power": 295,
+          "cost": 225
+        },
+        {
+          "hp": 231,
+          "power": 300,
+          "cost": 230
+        },
+        {
+          "hp": 234,
+          "power": 305,
+          "cost": 235
+        },
+        {
+          "hp": 237,
+          "power": 310,
+          "cost": 240
+        },
+        {
+          "hp": 240,
+          "power": 315,
+          "cost": 245
+        },
+        {
+          "hp": 243,
+          "power": 318,
+          "cost": 255
+        },
+        {
+          "hp": 246,
+          "power": 321,
+          "cost": 265
+        },
+        {
+          "hp": 249,
+          "power": 324,
+          "cost": 275
+        },
+        {
+          "hp": 252,
+          "power": 327,
+          "cost": 285
+        },
+        {
+          "hp": 255,
+          "power": 330,
+          "cost": 295
+        },
+        {
+          "hp": 258,
+          "power": 333,
+          "cost": 305
+        },
+        {
+          "hp": 262,
+          "power": 336,
+          "cost": 315
+        },
+        {
+          "hp": 265,
+          "power": 339,
+          "cost": 325
+        },
+        {
+          "hp": 268,
+          "power": 342,
+          "cost": 335
+        },
+        {
+          "hp": 271,
+          "power": 345,
+          "cost": 345
+        },
+        {
+          "hp": 274,
+          "power": 348,
+          "cost": 355
+        },
+        {
+          "hp": 277,
+          "power": 351,
+          "cost": 365
+        },
+        {
+          "hp": 280,
+          "power": 354,
+          "cost": 375
+        },
+        {
+          "hp": 283,
+          "power": 357,
+          "cost": 385
+        },
+        {
+          "hp": 286,
+          "power": 360,
+          "cost": 395
+        },
+        {
+          "hp": 289,
+          "power": 363,
+          "cost": 405
+        },
+        {
+          "hp": 292,
+          "power": 366,
+          "cost": 415
+        },
+        {
+          "hp": 295,
+          "power": 369,
+          "cost": 425
+        },
+        {
+          "hp": 298,
+          "power": 372,
+          "cost": 435
+        },
+        {
+          "hp": 302,
+          "power": 375,
+          "cost": 0
+        }
+      ]
+    },
+    {
+      "rarity": 2,
+      "levels": [
+        {
+          "hp": 140,
+          "power": 140,
+          "cost": 50
+        },
+        {
+          "hp": 144,
+          "power": 145,
+          "cost": 55
+        },
+        {
+          "hp": 147,
+          "power": 150,
+          "cost": 60
+        },
+        {
+          "hp": 151,
+          "power": 155,
+          "cost": 65
+        },
+        {
+          "hp": 154,
+          "power": 160,
+          "cost": 70
+        },
+        {
+          "hp": 158,
+          "power": 165,
+          "cost": 75
+        },
+        {
+          "hp": 162,
+          "power": 170,
+          "cost": 80
+        },
+        {
+          "hp": 165,
+          "power": 175,
+          "cost": 85
+        },
+        {
+          "hp": 169,
+          "power": 180,
+          "cost": 90
+        },
+        {
+          "hp": 172,
+          "power": 185,
+          "cost": 95
+        },
+        {
+          "hp": 176,
+          "power": 190,
+          "cost": 100
+        },
+        {
+          "hp": 179,
+          "power": 195,
+          "cost": 105
+        },
+        {
+          "hp": 183,
+          "power": 200,
+          "cost": 110
+        },
+        {
+          "hp": 187,
+          "power": 205,
+          "cost": 115
+        },
+        {
+          "hp": 190,
+          "power": 210,
+          "cost": 120
+        },
+        {
+          "hp": 194,
+          "power": 215,
+          "cost": 125
+        },
+        {
+          "hp": 197,
+          "power": 220,
+          "cost": 130
+        },
+        {
+          "hp": 201,
+          "power": 225,
+          "cost": 135
+        },
+        {
+          "hp": 205,
+          "power": 230,
+          "cost": 140
+        },
+        {
+          "hp": 208,
+          "power": 235,
+          "cost": 145
+        },
+        {
+          "hp": 212,
+          "power": 240,
+          "cost": 150
+        },
+        {
+          "hp": 215,
+          "power": 245,
+          "cost": 155
+        },
+        {
+          "hp": 219,
+          "power": 250,
+          "cost": 160
+        },
+        {
+          "hp": 223,
+          "power": 255,
+          "cost": 165
+        },
+        {
+          "hp": 226,
+          "power": 260,
+          "cost": 170
+        },
+        {
+          "hp": 230,
+          "power": 265,
+          "cost": 175
+        },
+        {
+          "hp": 233,
+          "power": 270,
+          "cost": 180
+        },
+        {
+          "hp": 237,
+          "power": 275,
+          "cost": 185
+        },
+        {
+          "hp": 241,
+          "power": 280,
+          "cost": 190
+        },
+        {
+          "hp": 244,
+          "power": 285,
+          "cost": 195
+        },
+        {
+          "hp": 248,
+          "power": 290,
+          "cost": 200
+        },
+        {
+          "hp": 251,
+          "power": 295,
+          "cost": 205
+        },
+        {
+          "hp": 255,
+          "power": 300,
+          "cost": 210
+        },
+        {
+          "hp": 258,
+          "power": 305,
+          "cost": 215
+        },
+        {
+          "hp": 262,
+          "power": 310,
+          "cost": 220
+        },
+        {
+          "hp": 266,
+          "power": 315,
+          "cost": 225
+        },
+        {
+          "hp": 269,
+          "power": 320,
+          "cost": 230
+        },
+        {
+          "hp": 273,
+          "power": 325,
+          "cost": 235
+        },
+        {
+          "hp": 276,
+          "power": 330,
+          "cost": 240
+        },
+        {
+          "hp": 280,
+          "power": 335,
+          "cost": 245
+        },
+        {
+          "hp": 284,
+          "power": 338,
+          "cost": 255
+        },
+        {
+          "hp": 287,
+          "power": 341,
+          "cost": 265
+        },
+        {
+          "hp": 291,
+          "power": 344,
+          "cost": 275
+        },
+        {
+          "hp": 294,
+          "power": 347,
+          "cost": 285
+        },
+        {
+          "hp": 298,
+          "power": 350,
+          "cost": 295
+        },
+        {
+          "hp": 302,
+          "power": 353,
+          "cost": 305
+        },
+        {
+          "hp": 305,
+          "power": 356,
+          "cost": 315
+        },
+        {
+          "hp": 309,
+          "power": 359,
+          "cost": 325
+        },
+        {
+          "hp": 312,
+          "power": 362,
+          "cost": 335
+        },
+        {
+          "hp": 316,
+          "power": 365,
+          "cost": 345
+        },
+        {
+          "hp": 319,
+          "power": 368,
+          "cost": 355
+        },
+        {
+          "hp": 323,
+          "power": 371,
+          "cost": 365
+        },
+        {
+          "hp": 327,
+          "power": 374,
+          "cost": 375
+        },
+        {
+          "hp": 330,
+          "power": 377,
+          "cost": 385
+        },
+        {
+          "hp": 334,
+          "power": 380,
+          "cost": 395
+        },
+        {
+          "hp": 337,
+          "power": 383,
+          "cost": 405
+        },
+        {
+          "hp": 341,
+          "power": 386,
+          "cost": 415
+        },
+        {
+          "hp": 345,
+          "power": 389,
+          "cost": 425
+        },
+        {
+          "hp": 348,
+          "power": 392,
+          "cost": 435
+        },
+        {
+          "hp": 352,
+          "power": 395,
+          "cost": 445
+        },
+        {
+          "hp": 355,
+          "power": 397,
+          "cost": 465
+        },
+        {
+          "hp": 359,
+          "power": 399,
+          "cost": 485
+        },
+        {
+          "hp": 363,
+          "power": 401,
+          "cost": 505
+        },
+        {
+          "hp": 366,
+          "power": 403,
+          "cost": 525
+        },
+        {
+          "hp": 370,
+          "power": 405,
+          "cost": 545
+        },
+        {
+          "hp": 373,
+          "power": 407,
+          "cost": 565
+        },
+        {
+          "hp": 377,
+          "power": 409,
+          "cost": 585
+        },
+        {
+          "hp": 381,
+          "power": 411,
+          "cost": 605
+        },
+        {
+          "hp": 384,
+          "power": 413,
+          "cost": 625
+        },
+        {
+          "hp": 388,
+          "power": 415,
+          "cost": 645
+        },
+        {
+          "hp": 391,
+          "power": 417,
+          "cost": 665
+        },
+        {
+          "hp": 395,
+          "power": 419,
+          "cost": 685
+        },
+        {
+          "hp": 398,
+          "power": 421,
+          "cost": 705
+        },
+        {
+          "hp": 402,
+          "power": 423,
+          "cost": 725
+        },
+        {
+          "hp": 406,
+          "power": 425,
+          "cost": 745
+        },
+        {
+          "hp": 409,
+          "power": 427,
+          "cost": 765
+        },
+        {
+          "hp": 413,
+          "power": 429,
+          "cost": 785
+        },
+        {
+          "hp": 416,
+          "power": 431,
+          "cost": 805
+        },
+        {
+          "hp": 420,
+          "power": 433,
+          "cost": 825
+        },
+        {
+          "hp": 424,
+          "power": 435,
+          "cost": 0
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "C1001",
+      "artist": "Ameniwa",
+      "rarity": 0,
+      "kind": 0,
+      "skills": [
+        {
+          "cost": 10,
+          "interval": 40,
+          "comboInterval": 0,
+          "chance": 0.25,
+          "heal": 50,
+          "scoreBonus": 0.0,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 15,
+          "interval": 40,
+          "comboInterval": 0,
+          "chance": 0.26,
+          "heal": 55,
+          "scoreBonus": 0.0,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 20,
+          "interval": 40,
+          "comboInterval": 0,
+          "chance": 0.27,
+          "heal": 60,
+          "scoreBonus": 0.0,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 25,
+          "interval": 40,
+          "comboInterval": 0,
+          "chance": 0.28,
+          "heal": 65,
+          "scoreBonus": 0.0,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 30,
+          "interval": 40,
+          "comboInterval": 0,
+          "chance": 0.29,
+          "heal": 70,
+          "scoreBonus": 0.0,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 35,
+          "interval": 40,
+          "comboInterval": 0,
+          "chance": 0.3,
+          "heal": 75,
+          "scoreBonus": 0.0,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 40,
+          "interval": 40,
+          "comboInterval": 0,
+          "chance": 0.31,
+          "heal": 80,
+          "scoreBonus": 0.0,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 45,
+          "interval": 40,
+          "comboInterval": 0,
+          "chance": 0.32,
+          "heal": 85,
+          "scoreBonus": 0.0,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 50,
+          "interval": 40,
+          "comboInterval": 0,
+          "chance": 0.33,
+          "heal": 90,
+          "scoreBonus": 0.0,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 0,
+          "interval": 40,
+          "comboInterval": 0,
+          "chance": 0.34,
+          "heal": 100,
+          "scoreBonus": 0.0,
+          "protectSeconds": 0.0
+        }
+      ]
+    },
+    {
+      "id": "C1002",
+      "artist": "高宮憂(@__TKMYY)",
+      "rarity": 0,
+      "kind": 1,
+      "skills": [
+        {
+          "cost": 10,
+          "interval": 40,
+          "comboInterval": 0,
+          "chance": 0.25,
+          "heal": 0,
+          "scoreBonus": 0.25,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 15,
+          "interval": 40,
+          "comboInterval": 0,
+          "chance": 0.26,
+          "heal": 0,
+          "scoreBonus": 0.26,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 20,
+          "interval": 40,
+          "comboInterval": 0,
+          "chance": 0.27,
+          "heal": 0,
+          "scoreBonus": 0.27,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 25,
+          "interval": 40,
+          "comboInterval": 0,
+          "chance": 0.28,
+          "heal": 0,
+          "scoreBonus": 0.28,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 30,
+          "interval": 40,
+          "comboInterval": 0,
+          "chance": 0.29,
+          "heal": 0,
+          "scoreBonus": 0.29,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 35,
+          "interval": 40,
+          "comboInterval": 0,
+          "chance": 0.3,
+          "heal": 0,
+          "scoreBonus": 0.3,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 40,
+          "interval": 40,
+          "comboInterval": 0,
+          "chance": 0.31,
+          "heal": 0,
+          "scoreBonus": 0.31,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 45,
+          "interval": 40,
+          "comboInterval": 0,
+          "chance": 0.32,
+          "heal": 0,
+          "scoreBonus": 0.32,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 50,
+          "interval": 40,
+          "comboInterval": 0,
+          "chance": 0.33,
+          "heal": 0,
+          "scoreBonus": 0.33,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 0,
+          "interval": 40,
+          "comboInterval": 0,
+          "chance": 0.34,
+          "heal": 0,
+          "scoreBonus": 0.35,
+          "protectSeconds": 0.0
+        }
+      ]
+    },
+    {
+      "id": "C1003",
+      "artist": "みや【Mo_2Re5】",
+      "rarity": 0,
+      "kind": 2,
+      "skills": [
+        {
+          "cost": 10,
+          "interval": 40,
+          "comboInterval": 0,
+          "chance": 0.25,
+          "heal": 0,
+          "scoreBonus": 0.0,
+          "protectSeconds": 2.0
+        },
+        {
+          "cost": 15,
+          "interval": 40,
+          "comboInterval": 0,
+          "chance": 0.26,
+          "heal": 0,
+          "scoreBonus": 0.0,
+          "protectSeconds": 2.1
+        },
+        {
+          "cost": 20,
+          "interval": 40,
+          "comboInterval": 0,
+          "chance": 0.27,
+          "heal": 0,
+          "scoreBonus": 0.0,
+          "protectSeconds": 2.2
+        },
+        {
+          "cost": 25,
+          "interval": 40,
+          "comboInterval": 0,
+          "chance": 0.28,
+          "heal": 0,
+          "scoreBonus": 0.0,
+          "protectSeconds": 2.3
+        },
+        {
+          "cost": 30,
+          "interval": 40,
+          "comboInterval": 0,
+          "chance": 0.29,
+          "heal": 0,
+          "scoreBonus": 0.0,
+          "protectSeconds": 2.4
+        },
+        {
+          "cost": 35,
+          "interval": 40,
+          "comboInterval": 0,
+          "chance": 0.3,
+          "heal": 0,
+          "scoreBonus": 0.0,
+          "protectSeconds": 2.5
+        },
+        {
+          "cost": 40,
+          "interval": 40,
+          "comboInterval": 0,
+          "chance": 0.31,
+          "heal": 0,
+          "scoreBonus": 0.0,
+          "protectSeconds": 2.6
+        },
+        {
+          "cost": 45,
+          "interval": 40,
+          "comboInterval": 0,
+          "chance": 0.32,
+          "heal": 0,
+          "scoreBonus": 0.0,
+          "protectSeconds": 2.7
+        },
+        {
+          "cost": 50,
+          "interval": 40,
+          "comboInterval": 0,
+          "chance": 0.33,
+          "heal": 0,
+          "scoreBonus": 0.0,
+          "protectSeconds": 2.8
+        },
+        {
+          "cost": 0,
+          "interval": 40,
+          "comboInterval": 0,
+          "chance": 0.34,
+          "heal": 0,
+          "scoreBonus": 0.0,
+          "protectSeconds": 3.0
+        }
+      ]
+    },
+    {
+      "id": "C2001",
+      "artist": "Haraki",
+      "rarity": 1,
+      "kind": 0,
+      "skills": [
+        {
+          "cost": 10,
+          "interval": 35,
+          "comboInterval": 0,
+          "chance": 0.3,
+          "heal": 70,
+          "scoreBonus": 0.0,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 15,
+          "interval": 35,
+          "comboInterval": 0,
+          "chance": 0.31,
+          "heal": 75,
+          "scoreBonus": 0.0,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 20,
+          "interval": 35,
+          "comboInterval": 0,
+          "chance": 0.32,
+          "heal": 80,
+          "scoreBonus": 0.0,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 25,
+          "interval": 35,
+          "comboInterval": 0,
+          "chance": 0.33,
+          "heal": 85,
+          "scoreBonus": 0.0,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 30,
+          "interval": 35,
+          "comboInterval": 0,
+          "chance": 0.34,
+          "heal": 90,
+          "scoreBonus": 0.0,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 35,
+          "interval": 35,
+          "comboInterval": 0,
+          "chance": 0.35,
+          "heal": 95,
+          "scoreBonus": 0.0,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 40,
+          "interval": 35,
+          "comboInterval": 0,
+          "chance": 0.36,
+          "heal": 100,
+          "scoreBonus": 0.0,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 45,
+          "interval": 35,
+          "comboInterval": 0,
+          "chance": 0.37,
+          "heal": 105,
+          "scoreBonus": 0.0,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 50,
+          "interval": 35,
+          "comboInterval": 0,
+          "chance": 0.38,
+          "heal": 110,
+          "scoreBonus": 0.0,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 0,
+          "interval": 35,
+          "comboInterval": 0,
+          "chance": 0.39,
+          "heal": 120,
+          "scoreBonus": 0.0,
+          "protectSeconds": 0.0
+        }
+      ]
+    },
+    {
+      "id": "C2002",
+      "artist": "sumizome",
+      "rarity": 1,
+      "kind": 1,
+      "skills": [
+        {
+          "cost": 10,
+          "interval": 35,
+          "comboInterval": 0,
+          "chance": 0.3,
+          "heal": 0,
+          "scoreBonus": 0.35,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 15,
+          "interval": 35,
+          "comboInterval": 0,
+          "chance": 0.31,
+          "heal": 0,
+          "scoreBonus": 0.36,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 20,
+          "interval": 35,
+          "comboInterval": 0,
+          "chance": 0.32,
+          "heal": 0,
+          "scoreBonus": 0.37,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 25,
+          "interval": 35,
+          "comboInterval": 0,
+          "chance": 0.33,
+          "heal": 0,
+          "scoreBonus": 0.38,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 30,
+          "interval": 35,
+          "comboInterval": 0,
+          "chance": 0.34,
+          "heal": 0,
+          "scoreBonus": 0.39,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 35,
+          "interval": 35,
+          "comboInterval": 0,
+          "chance": 0.35,
+          "heal": 0,
+          "scoreBonus": 0.4,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 40,
+          "interval": 35,
+          "comboInterval": 0,
+          "chance": 0.36,
+          "heal": 0,
+          "scoreBonus": 0.41,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 45,
+          "interval": 35,
+          "comboInterval": 0,
+          "chance": 0.37,
+          "heal": 0,
+          "scoreBonus": 0.42,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 50,
+          "interval": 35,
+          "comboInterval": 0,
+          "chance": 0.38,
+          "heal": 0,
+          "scoreBonus": 0.43,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 0,
+          "interval": 35,
+          "comboInterval": 0,
+          "chance": 0.39,
+          "heal": 0,
+          "scoreBonus": 0.45,
+          "protectSeconds": 0.0
+        }
+      ]
+    },
+    {
+      "id": "C2003",
+      "artist": "2gihagi",
+      "rarity": 1,
+      "kind": 2,
+      "skills": [
+        {
+          "cost": 10,
+          "interval": 35,
+          "comboInterval": 0,
+          "chance": 0.3,
+          "heal": 0,
+          "scoreBonus": 0.0,
+          "protectSeconds": 2.5
+        },
+        {
+          "cost": 15,
+          "interval": 35,
+          "comboInterval": 0,
+          "chance": 0.31,
+          "heal": 0,
+          "scoreBonus": 0.0,
+          "protectSeconds": 2.6
+        },
+        {
+          "cost": 20,
+          "interval": 35,
+          "comboInterval": 0,
+          "chance": 0.32,
+          "heal": 0,
+          "scoreBonus": 0.0,
+          "protectSeconds": 2.7
+        },
+        {
+          "cost": 25,
+          "interval": 35,
+          "comboInterval": 0,
+          "chance": 0.33,
+          "heal": 0,
+          "scoreBonus": 0.0,
+          "protectSeconds": 2.8
+        },
+        {
+          "cost": 30,
+          "interval": 35,
+          "comboInterval": 0,
+          "chance": 0.34,
+          "heal": 0,
+          "scoreBonus": 0.0,
+          "protectSeconds": 2.9
+        },
+        {
+          "cost": 35,
+          "interval": 35,
+          "comboInterval": 0,
+          "chance": 0.35,
+          "heal": 0,
+          "scoreBonus": 0.0,
+          "protectSeconds": 3.0
+        },
+        {
+          "cost": 40,
+          "interval": 35,
+          "comboInterval": 0,
+          "chance": 0.36,
+          "heal": 0,
+          "scoreBonus": 0.0,
+          "protectSeconds": 3.1
+        },
+        {
+          "cost": 45,
+          "interval": 35,
+          "comboInterval": 0,
+          "chance": 0.37,
+          "heal": 0,
+          "scoreBonus": 0.0,
+          "protectSeconds": 3.2
+        },
+        {
+          "cost": 50,
+          "interval": 35,
+          "comboInterval": 0,
+          "chance": 0.38,
+          "heal": 0,
+          "scoreBonus": 0.0,
+          "protectSeconds": 3.3
+        },
+        {
+          "cost": 0,
+          "interval": 35,
+          "comboInterval": 0,
+          "chance": 0.39,
+          "heal": 0,
+          "scoreBonus": 0.0,
+          "protectSeconds": 3.5
+        }
+      ]
+    },
+    {
+      "id": "C3001",
+      "artist": "sumizome",
+      "rarity": 2,
+      "kind": 0,
+      "skills": [
+        {
+          "cost": 10,
+          "interval": 30,
+          "comboInterval": 0,
+          "chance": 0.35,
+          "heal": 90,
+          "scoreBonus": 0.0,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 15,
+          "interval": 30,
+          "comboInterval": 0,
+          "chance": 0.36,
+          "heal": 95,
+          "scoreBonus": 0.0,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 20,
+          "interval": 30,
+          "comboInterval": 0,
+          "chance": 0.37,
+          "heal": 100,
+          "scoreBonus": 0.0,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 25,
+          "interval": 30,
+          "comboInterval": 0,
+          "chance": 0.38,
+          "heal": 105,
+          "scoreBonus": 0.0,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 30,
+          "interval": 30,
+          "comboInterval": 0,
+          "chance": 0.39,
+          "heal": 110,
+          "scoreBonus": 0.0,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 35,
+          "interval": 30,
+          "comboInterval": 0,
+          "chance": 0.4,
+          "heal": 115,
+          "scoreBonus": 0.0,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 40,
+          "interval": 30,
+          "comboInterval": 0,
+          "chance": 0.41,
+          "heal": 120,
+          "scoreBonus": 0.0,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 45,
+          "interval": 30,
+          "comboInterval": 0,
+          "chance": 0.42,
+          "heal": 125,
+          "scoreBonus": 0.0,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 50,
+          "interval": 30,
+          "comboInterval": 0,
+          "chance": 0.43,
+          "heal": 130,
+          "scoreBonus": 0.0,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 0,
+          "interval": 30,
+          "comboInterval": 0,
+          "chance": 0.44,
+          "heal": 140,
+          "scoreBonus": 0.0,
+          "protectSeconds": 0.0
+        }
+      ]
+    },
+    {
+      "id": "C3002",
+      "artist": "ゼグァール",
+      "rarity": 2,
+      "kind": 1,
+      "skills": [
+        {
+          "cost": 10,
+          "interval": 30,
+          "comboInterval": 0,
+          "chance": 0.35,
+          "heal": 0,
+          "scoreBonus": 0.4,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 15,
+          "interval": 30,
+          "comboInterval": 0,
+          "chance": 0.36,
+          "heal": 0,
+          "scoreBonus": 0.41,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 20,
+          "interval": 30,
+          "comboInterval": 0,
+          "chance": 0.37,
+          "heal": 0,
+          "scoreBonus": 0.42,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 25,
+          "interval": 30,
+          "comboInterval": 0,
+          "chance": 0.38,
+          "heal": 0,
+          "scoreBonus": 0.43,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 30,
+          "interval": 30,
+          "comboInterval": 0,
+          "chance": 0.39,
+          "heal": 0,
+          "scoreBonus": 0.44,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 35,
+          "interval": 30,
+          "comboInterval": 0,
+          "chance": 0.4,
+          "heal": 0,
+          "scoreBonus": 0.45,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 40,
+          "interval": 30,
+          "comboInterval": 0,
+          "chance": 0.41,
+          "heal": 0,
+          "scoreBonus": 0.46,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 45,
+          "interval": 30,
+          "comboInterval": 0,
+          "chance": 0.42,
+          "heal": 0,
+          "scoreBonus": 0.47,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 50,
+          "interval": 30,
+          "comboInterval": 0,
+          "chance": 0.43,
+          "heal": 0,
+          "scoreBonus": 0.48,
+          "protectSeconds": 0.0
+        },
+        {
+          "cost": 0,
+          "interval": 30,
+          "comboInterval": 0,
+          "chance": 0.44,
+          "heal": 0,
+          "scoreBonus": 0.5,
+          "protectSeconds": 0.0
+        }
+      ]
+    },
+    {
+      "id": "C3003",
+      "artist": "なぎみそ",
+      "rarity": 2,
+      "kind": 2,
+      "skills": [
+        {
+          "cost": 10,
+          "interval": 30,
+          "comboInterval": 0,
+          "chance": 0.35,
+          "heal": 0,
+          "scoreBonus": 0.0,
+          "protectSeconds": 3.0
+        },
+        {
+          "cost": 15,
+          "interval": 30,
+          "comboInterval": 0,
+          "chance": 0.36,
+          "heal": 0,
+          "scoreBonus": 0.0,
+          "protectSeconds": 3.1
+        },
+        {
+          "cost": 20,
+          "interval": 30,
+          "comboInterval": 0,
+          "chance": 0.37,
+          "heal": 0,
+          "scoreBonus": 0.0,
+          "protectSeconds": 3.2
+        },
+        {
+          "cost": 25,
+          "interval": 30,
+          "comboInterval": 0,
+          "chance": 0.38,
+          "heal": 0,
+          "scoreBonus": 0.0,
+          "protectSeconds": 3.3
+        },
+        {
+          "cost": 30,
+          "interval": 30,
+          "comboInterval": 0,
+          "chance": 0.39,
+          "heal": 0,
+          "scoreBonus": 0.0,
+          "protectSeconds": 3.4
+        },
+        {
+          "cost": 35,
+          "interval": 30,
+          "comboInterval": 0,
+          "chance": 0.4,
+          "heal": 0,
+          "scoreBonus": 0.0,
+          "protectSeconds": 3.5
+        },
+        {
+          "cost": 40,
+          "interval": 30,
+          "comboInterval": 0,
+          "chance": 0.41,
+          "heal": 0,
+          "scoreBonus": 0.0,
+          "protectSeconds": 3.6
+        },
+        {
+          "cost": 45,
+          "interval": 30,
+          "comboInterval": 0,
+          "chance": 0.42,
+          "heal": 0,
+          "scoreBonus": 0.0,
+          "protectSeconds": 3.7
+        },
+        {
+          "cost": 50,
+          "interval": 30,
+          "comboInterval": 0,
+          "chance": 0.43,
+          "heal": 0,
+          "scoreBonus": 0.0,
+          "protectSeconds": 3.8
+        },
+        {
+          "cost": 0,
+          "interval": 30,
+          "comboInterval": 0,
+          "chance": 0.44,
+          "heal": 0,
+          "scoreBonus": 0.0,
+          "protectSeconds": 4.0
+        }
+      ]
+    }
+  ],
+  "scoreSkillSeconds": 5,
+  "belowCBaseMultiplier": 0.5,
+  "devilDamage": 2,
+  "ticketTokens": 50,
+  "hardScorePerPointForS": 350
+}

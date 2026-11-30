@@ -1,0 +1,5 @@
+{
+  "name": "Vicana.Editor",
+  "references": ["Vicana.Runtime", "com.bennykok.rgs.runtime", "Unity.TextMeshPro", "UnityEngine.UI", "UnityEditor.TestRunner", "UnityEngine.TestRunner"],
+  "includePlatforms": ["Editor"]
+}

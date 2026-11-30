@@ -1,0 +1,5829 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c9aee7e548d5de44a366308702e981a, type: 3}
+  m_Name: Song5
+  m_EditorClassIdentifier: 
+  coverArt: {fileID: 0}
+  clip: {fileID: 8300000, guid: 2eb13921edfe8b140afc075174059dd8, type: 3}
+  author: ANGL
+  bpm: 186
+  chartTimeOffset: 0
+  speedModifier: 1
+  customMidiMapping: {fileID: 0}
+  customPrefabMapping: {fileID: 0}
+  metadata:
+    values: []
+  useCurrentBpmMidiImport: 0
+  notes:
+  - noteName: 0
+    noteOctave: 4
+    time: 1.304323
+    noteLength: 0
+    beatIndex: 4.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 1.304323
+    noteLength: 0
+    beatIndex: 4.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 1.384968
+    noteLength: 0
+    beatIndex: 4.2934
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 1.465613
+    noteLength: 0
+    beatIndex: 4.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 1.626903
+    noteLength: 0
+    beatIndex: 5.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 1.707548
+    noteLength: 0
+    beatIndex: 5.2934
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 1.788194
+    noteLength: 0
+    beatIndex: 5.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 1.868839
+    noteLength: 0
+    beatIndex: 5.7934
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 1.949484
+    noteLength: 0
+    beatIndex: 6.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 2.110774
+    noteLength: 0
+    beatIndex: 6.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 2.272065
+    noteLength: 0
+    beatIndex: 7.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 6
+    time: 2.433355
+    noteLength: 0
+    beatIndex: 7.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 2.594645
+    noteLength: 0
+    beatIndex: 8.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 2.594645
+    noteLength: 0.645161
+    beatIndex: 8.0434
+    beatLengthIndex: 2
+  - noteName: 7
+    noteOctave: 4
+    time: 2.67529
+    noteLength: 0
+    beatIndex: 8.2934
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 7
+    time: 2.755935
+    noteLength: 0
+    beatIndex: 8.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 2.836581
+    noteLength: 0
+    beatIndex: 8.7934
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 2.917226
+    noteLength: 0
+    beatIndex: 9.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 3.078516
+    noteLength: 0
+    beatIndex: 9.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 3.239806
+    noteLength: 0
+    beatIndex: 10.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 3.401097
+    noteLength: 0
+    beatIndex: 10.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 3.562387
+    noteLength: 0
+    beatIndex: 11.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 3.723677
+    noteLength: 0
+    beatIndex: 11.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 3.884968
+    noteLength: 0
+    beatIndex: 12.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 3.884968
+    noteLength: 0
+    beatIndex: 12.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 4.046258
+    noteLength: 0
+    beatIndex: 12.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 4.207548
+    noteLength: 0
+    beatIndex: 13.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 4.368839
+    noteLength: 0
+    beatIndex: 13.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 4.530129
+    noteLength: 0
+    beatIndex: 14.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 7
+    time: 4.691419
+    noteLength: 0
+    beatIndex: 14.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 4.85271
+    noteLength: 0
+    beatIndex: 15.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 5.17529
+    noteLength: 0.645161
+    beatIndex: 16.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 5.336581
+    noteLength: 0
+    beatIndex: 16.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 5.497871
+    noteLength: 0
+    beatIndex: 17.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 5.659161
+    noteLength: 0
+    beatIndex: 17.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 5.820452
+    noteLength: 0
+    beatIndex: 18.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 5.981742
+    noteLength: 0
+    beatIndex: 18.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 6.143032
+    noteLength: 0
+    beatIndex: 19.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 6
+    time: 6.304323
+    noteLength: 0
+    beatIndex: 19.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 6.465613
+    noteLength: 0
+    beatIndex: 20.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 6.465613
+    noteLength: 0
+    beatIndex: 20.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 7
+    time: 6.626903
+    noteLength: 0
+    beatIndex: 20.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 6.788194
+    noteLength: 0
+    beatIndex: 21.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 7.110774
+    noteLength: 0
+    beatIndex: 22.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 7.272065
+    noteLength: 0
+    beatIndex: 22.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 7.433355
+    noteLength: 0
+    beatIndex: 23.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 5
+    time: 7.755935
+    noteLength: 0.645161
+    beatIndex: 24.0434
+    beatLengthIndex: 2
+  - noteName: 5
+    noteOctave: 4
+    time: 7.917226
+    noteLength: 0
+    beatIndex: 24.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 7.997871
+    noteLength: 0
+    beatIndex: 24.7934
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 8.078516
+    noteLength: 0
+    beatIndex: 25.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 8.401097
+    noteLength: 0
+    beatIndex: 26.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 7
+    time: 8.562387
+    noteLength: 0
+    beatIndex: 26.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 8.723677
+    noteLength: 0
+    beatIndex: 27.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 6
+    time: 8.884968
+    noteLength: 0
+    beatIndex: 27.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 9.046258
+    noteLength: 0
+    beatIndex: 28.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 9.207548
+    noteLength: 0
+    beatIndex: 28.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 9.368839
+    noteLength: 0
+    beatIndex: 29.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 9.691419
+    noteLength: 0
+    beatIndex: 30.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 9.85271
+    noteLength: 0
+    beatIndex: 30.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 10.014
+    noteLength: 0
+    beatIndex: 31.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 10.336581
+    noteLength: 0
+    beatIndex: 32.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 10.336581
+    noteLength: 0.645161
+    beatIndex: 32.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 7
+    time: 10.497871
+    noteLength: 0
+    beatIndex: 32.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 10.659161
+    noteLength: 0
+    beatIndex: 33.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 10.820452
+    noteLength: 0
+    beatIndex: 33.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 10.981742
+    noteLength: 0
+    beatIndex: 34.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 11.143032
+    noteLength: 0
+    beatIndex: 34.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 11.304323
+    noteLength: 0
+    beatIndex: 35.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 11.626903
+    noteLength: 0
+    beatIndex: 36.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 11.788194
+    noteLength: 0
+    beatIndex: 36.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 11.868839
+    noteLength: 0
+    beatIndex: 36.7934
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 11.949484
+    noteLength: 0
+    beatIndex: 37.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 12.110774
+    noteLength: 0
+    beatIndex: 37.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 12.272065
+    noteLength: 0
+    beatIndex: 38.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 7
+    time: 12.433355
+    noteLength: 0
+    beatIndex: 38.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 12.594645
+    noteLength: 0
+    beatIndex: 39.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 6
+    time: 12.755935
+    noteLength: 0
+    beatIndex: 39.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 12.917226
+    noteLength: 0
+    beatIndex: 40.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 12.917226
+    noteLength: 0.645161
+    beatIndex: 40.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 13.078516
+    noteLength: 0
+    beatIndex: 40.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 13.239806
+    noteLength: 0
+    beatIndex: 41.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 13.401097
+    noteLength: 0
+    beatIndex: 41.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 13.562387
+    noteLength: 0
+    beatIndex: 42.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 13.723677
+    noteLength: 0
+    beatIndex: 42.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 13.884968
+    noteLength: 0
+    beatIndex: 43.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 14.207548
+    noteLength: 0
+    beatIndex: 44.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 14.207548
+    noteLength: 0
+    beatIndex: 44.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 7
+    time: 14.368839
+    noteLength: 0
+    beatIndex: 44.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 14.530129
+    noteLength: 0
+    beatIndex: 45.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 14.691419
+    noteLength: 0
+    beatIndex: 45.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 14.85271
+    noteLength: 0
+    beatIndex: 46.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 15.014
+    noteLength: 0
+    beatIndex: 46.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 15.17529
+    noteLength: 0
+    beatIndex: 47.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 15.497871
+    noteLength: 0.645161
+    beatIndex: 48.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 15.659161
+    noteLength: 0
+    beatIndex: 48.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 15.820452
+    noteLength: 0
+    beatIndex: 49.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 16.143032
+    noteLength: 0
+    beatIndex: 50.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 7
+    time: 16.304323
+    noteLength: 0
+    beatIndex: 50.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 16.465612
+    noteLength: 0
+    beatIndex: 51.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 16.788195
+    noteLength: 0
+    beatIndex: 52.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 16.788195
+    noteLength: 0
+    beatIndex: 52.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 16.949484
+    noteLength: 0
+    beatIndex: 52.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 17.030128
+    noteLength: 0
+    beatIndex: 52.7934
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 17.110773
+    noteLength: 0
+    beatIndex: 53.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 17.272064
+    noteLength: 0
+    beatIndex: 53.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 17.433355
+    noteLength: 0
+    beatIndex: 54.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 17.594645
+    noteLength: 0
+    beatIndex: 54.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 17.755936
+    noteLength: 0
+    beatIndex: 55.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 5
+    time: 18.078516
+    noteLength: 0.645161
+    beatIndex: 56.0434
+    beatLengthIndex: 2
+  - noteName: 5
+    noteOctave: 7
+    time: 18.239805
+    noteLength: 0
+    beatIndex: 56.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 18.401096
+    noteLength: 0
+    beatIndex: 57.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 18.723677
+    noteLength: 0
+    beatIndex: 58.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 18.884968
+    noteLength: 0
+    beatIndex: 58.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 19.046259
+    noteLength: 0
+    beatIndex: 59.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 6
+    time: 19.207548
+    noteLength: 0
+    beatIndex: 59.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 19.36884
+    noteLength: 0
+    beatIndex: 60.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 19.530128
+    noteLength: 0
+    beatIndex: 60.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 19.69142
+    noteLength: 0
+    beatIndex: 61.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 19.85271
+    noteLength: 0
+    beatIndex: 61.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 20.014
+    noteLength: 0
+    beatIndex: 62.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 7
+    time: 20.17529
+    noteLength: 0
+    beatIndex: 62.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 20.33658
+    noteLength: 0
+    beatIndex: 63.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 20.65916
+    noteLength: 0
+    beatIndex: 64.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 20.65916
+    noteLength: 0.645161
+    beatIndex: 64.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 20.820452
+    noteLength: 0
+    beatIndex: 64.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 20.981743
+    noteLength: 0
+    beatIndex: 65.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 21.304323
+    noteLength: 0
+    beatIndex: 66.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 21.465612
+    noteLength: 0
+    beatIndex: 66.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 21.626904
+    noteLength: 0
+    beatIndex: 67.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 21.949484
+    noteLength: 0
+    beatIndex: 68.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 7
+    time: 22.110773
+    noteLength: 0
+    beatIndex: 68.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 22.272064
+    noteLength: 0
+    beatIndex: 69.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 22.433355
+    noteLength: 0
+    beatIndex: 69.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 22.594645
+    noteLength: 0
+    beatIndex: 70.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 22.755936
+    noteLength: 0
+    beatIndex: 70.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 22.917227
+    noteLength: 0
+    beatIndex: 71.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 6
+    time: 23.078516
+    noteLength: 0
+    beatIndex: 71.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 23.239805
+    noteLength: 0.645161
+    beatIndex: 72.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 23.401096
+    noteLength: 0
+    beatIndex: 72.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 23.481743
+    noteLength: 0
+    beatIndex: 72.7934
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 23.562387
+    noteLength: 0
+    beatIndex: 73.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 23.643032
+    noteLength: 0
+    beatIndex: 73.2934
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 23.723677
+    noteLength: 0
+    beatIndex: 73.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 23.804323
+    noteLength: 0
+    beatIndex: 73.7934
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 23.884968
+    noteLength: 0
+    beatIndex: 74.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 7
+    time: 24.046259
+    noteLength: 0
+    beatIndex: 74.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 24.207548
+    noteLength: 0
+    beatIndex: 75.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 6
+    time: 24.36884
+    noteLength: 0
+    beatIndex: 75.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 24.530128
+    noteLength: 0
+    beatIndex: 76.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 24.530128
+    noteLength: 0
+    beatIndex: 76.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 24.69142
+    noteLength: 0
+    beatIndex: 76.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 24.772064
+    noteLength: 0
+    beatIndex: 76.7934
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 24.85271
+    noteLength: 0
+    beatIndex: 77.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 25.014
+    noteLength: 0
+    beatIndex: 77.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 25.17529
+    noteLength: 0
+    beatIndex: 78.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 25.33658
+    noteLength: 0
+    beatIndex: 78.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 25.497871
+    noteLength: 0
+    beatIndex: 79.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 6
+    time: 25.65916
+    noteLength: 0
+    beatIndex: 79.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 25.820452
+    noteLength: 0
+    beatIndex: 80.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 25.820452
+    noteLength: 0.645161
+    beatIndex: 80.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 7
+    time: 25.981743
+    noteLength: 0
+    beatIndex: 80.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 26.062387
+    noteLength: 0
+    beatIndex: 80.7934
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 26.143032
+    noteLength: 0
+    beatIndex: 81.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 26.304323
+    noteLength: 0
+    beatIndex: 81.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 26.384968
+    noteLength: 0
+    beatIndex: 81.7934
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 26.465612
+    noteLength: 0
+    beatIndex: 82.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 26.626904
+    noteLength: 0
+    beatIndex: 82.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 26.788195
+    noteLength: 0
+    beatIndex: 83.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 6
+    time: 26.949484
+    noteLength: 0
+    beatIndex: 83.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 27.110773
+    noteLength: 0
+    beatIndex: 84.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 27.110773
+    noteLength: 0
+    beatIndex: 84.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 27.19142
+    noteLength: 0
+    beatIndex: 84.2934
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 27.272064
+    noteLength: 0
+    beatIndex: 84.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 27.35271
+    noteLength: 0
+    beatIndex: 84.7934
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 27.433355
+    noteLength: 0
+    beatIndex: 85.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 27.594645
+    noteLength: 0
+    beatIndex: 85.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 27.755936
+    noteLength: 0
+    beatIndex: 86.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 7
+    time: 27.917227
+    noteLength: 0
+    beatIndex: 86.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 28.078516
+    noteLength: 0
+    beatIndex: 87.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 6
+    time: 28.239805
+    noteLength: 0
+    beatIndex: 87.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 28.401096
+    noteLength: 0
+    beatIndex: 88.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 28.401096
+    noteLength: 0.645161
+    beatIndex: 88.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 28.562387
+    noteLength: 0
+    beatIndex: 88.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 28.643032
+    noteLength: 0
+    beatIndex: 88.7934
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 28.723677
+    noteLength: 0
+    beatIndex: 89.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 28.884968
+    noteLength: 0
+    beatIndex: 89.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 28.965612
+    noteLength: 0
+    beatIndex: 89.7934
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 29.046259
+    noteLength: 0
+    beatIndex: 90.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 29.207548
+    noteLength: 0
+    beatIndex: 90.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 29.36884
+    noteLength: 0
+    beatIndex: 91.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 6
+    time: 29.530128
+    noteLength: 0
+    beatIndex: 91.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 29.69142
+    noteLength: 0
+    beatIndex: 92.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 29.69142
+    noteLength: 0
+    beatIndex: 92.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 29.772064
+    noteLength: 0
+    beatIndex: 92.2934
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 7
+    time: 29.85271
+    noteLength: 0
+    beatIndex: 92.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 29.933355
+    noteLength: 0
+    beatIndex: 92.7934
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 30.014
+    noteLength: 0
+    beatIndex: 93.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 30.094645
+    noteLength: 0
+    beatIndex: 93.2934
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 30.17529
+    noteLength: 0
+    beatIndex: 93.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 30.255936
+    noteLength: 0
+    beatIndex: 93.7934
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 30.33658
+    noteLength: 0
+    beatIndex: 94.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 30.497871
+    noteLength: 0
+    beatIndex: 94.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 30.65916
+    noteLength: 0
+    beatIndex: 95.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 6
+    time: 30.820452
+    noteLength: 0
+    beatIndex: 95.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 30.981743
+    noteLength: 0
+    beatIndex: 96.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 30.981743
+    noteLength: 0.645161
+    beatIndex: 96.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 31.143032
+    noteLength: 0
+    beatIndex: 96.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 31.223677
+    noteLength: 0
+    beatIndex: 96.7934
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 31.304323
+    noteLength: 0
+    beatIndex: 97.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 31.465612
+    noteLength: 0
+    beatIndex: 97.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 31.546259
+    noteLength: 0
+    beatIndex: 97.7934
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 31.626904
+    noteLength: 0
+    beatIndex: 98.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 7
+    time: 31.788195
+    noteLength: 0
+    beatIndex: 98.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 31.949484
+    noteLength: 0
+    beatIndex: 99.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 6
+    time: 32.110775
+    noteLength: 0
+    beatIndex: 99.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 32.272064
+    noteLength: 0
+    beatIndex: 100.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 32.272064
+    noteLength: 0
+    beatIndex: 100.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 32.35271
+    noteLength: 0
+    beatIndex: 100.2934
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 32.433353
+    noteLength: 0
+    beatIndex: 100.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 32.514
+    noteLength: 0
+    beatIndex: 100.7934
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 32.594646
+    noteLength: 0
+    beatIndex: 101.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 32.67529
+    noteLength: 0
+    beatIndex: 101.2934
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 32.755936
+    noteLength: 0
+    beatIndex: 101.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 32.836582
+    noteLength: 0
+    beatIndex: 101.7934
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 32.917225
+    noteLength: 0
+    beatIndex: 102.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 33.078514
+    noteLength: 0
+    beatIndex: 102.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 33.239807
+    noteLength: 0
+    beatIndex: 103.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 6
+    time: 33.401096
+    noteLength: 0
+    beatIndex: 103.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 33.562386
+    noteLength: 0
+    beatIndex: 104.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 33.562386
+    noteLength: 0.645161
+    beatIndex: 104.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 7
+    time: 33.72368
+    noteLength: 0
+    beatIndex: 104.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 33.884968
+    noteLength: 0
+    beatIndex: 105.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 34.046257
+    noteLength: 0
+    beatIndex: 105.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 34.207546
+    noteLength: 0
+    beatIndex: 106.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 34.36884
+    noteLength: 0
+    beatIndex: 106.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 34.53013
+    noteLength: 0
+    beatIndex: 107.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 34.85271
+    noteLength: 0
+    beatIndex: 108.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 34.85271
+    noteLength: 0
+    beatIndex: 108.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 35.014
+    noteLength: 0
+    beatIndex: 108.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 35.094646
+    noteLength: 0
+    beatIndex: 108.7934
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 35.17529
+    noteLength: 0
+    beatIndex: 109.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 35.336582
+    noteLength: 0
+    beatIndex: 109.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 35.417225
+    noteLength: 0
+    beatIndex: 109.7934
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 35.49787
+    noteLength: 0
+    beatIndex: 110.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 7
+    time: 35.65916
+    noteLength: 0
+    beatIndex: 110.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 35.820454
+    noteLength: 0
+    beatIndex: 111.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 6
+    time: 35.981743
+    noteLength: 0
+    beatIndex: 111.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 36.143032
+    noteLength: 0
+    beatIndex: 112.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 36.143032
+    noteLength: 0.645161
+    beatIndex: 112.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 36.30432
+    noteLength: 0
+    beatIndex: 112.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 36.465614
+    noteLength: 0
+    beatIndex: 113.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 36.626904
+    noteLength: 0
+    beatIndex: 113.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 36.788193
+    noteLength: 0
+    beatIndex: 114.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 36.949486
+    noteLength: 0
+    beatIndex: 114.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 37.110775
+    noteLength: 0
+    beatIndex: 115.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 6
+    time: 37.272064
+    noteLength: 0
+    beatIndex: 115.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 37.433353
+    noteLength: 0
+    beatIndex: 116.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 37.433353
+    noteLength: 0
+    beatIndex: 116.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 7
+    time: 37.594646
+    noteLength: 0
+    beatIndex: 116.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 37.67529
+    noteLength: 0
+    beatIndex: 116.7934
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 37.755936
+    noteLength: 0
+    beatIndex: 117.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 37.917225
+    noteLength: 0
+    beatIndex: 117.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 37.99787
+    noteLength: 0
+    beatIndex: 117.7934
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 38.078514
+    noteLength: 0
+    beatIndex: 118.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 38.239807
+    noteLength: 0
+    beatIndex: 118.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 38.401096
+    noteLength: 0
+    beatIndex: 119.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 6
+    time: 38.562386
+    noteLength: 0
+    beatIndex: 119.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 38.72368
+    noteLength: 0
+    beatIndex: 120.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 38.72368
+    noteLength: 0.645161
+    beatIndex: 120.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 38.884968
+    noteLength: 0
+    beatIndex: 120.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 38.965614
+    noteLength: 0
+    beatIndex: 120.7934
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 39.046257
+    noteLength: 0
+    beatIndex: 121.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 39.207546
+    noteLength: 0
+    beatIndex: 121.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 39.288193
+    noteLength: 0
+    beatIndex: 121.7934
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 39.36884
+    noteLength: 0
+    beatIndex: 122.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 7
+    time: 39.53013
+    noteLength: 0
+    beatIndex: 122.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 39.691418
+    noteLength: 0
+    beatIndex: 123.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 6
+    time: 39.85271
+    noteLength: 0
+    beatIndex: 123.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 40.014
+    noteLength: 0
+    beatIndex: 124.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 40.014
+    noteLength: 0
+    beatIndex: 124.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 40.17529
+    noteLength: 0
+    beatIndex: 124.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 40.255936
+    noteLength: 0
+    beatIndex: 124.7934
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 40.336582
+    noteLength: 0
+    beatIndex: 125.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 40.49787
+    noteLength: 0
+    beatIndex: 125.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 40.65916
+    noteLength: 0
+    beatIndex: 126.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 40.820454
+    noteLength: 0
+    beatIndex: 126.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 40.981743
+    noteLength: 0
+    beatIndex: 127.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 6
+    time: 41.143032
+    noteLength: 0
+    beatIndex: 127.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 41.30432
+    noteLength: 0
+    beatIndex: 128.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 41.30432
+    noteLength: 0.645161
+    beatIndex: 128.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 7
+    time: 41.465614
+    noteLength: 0
+    beatIndex: 128.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 41.546257
+    noteLength: 0
+    beatIndex: 128.7934
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 41.626904
+    noteLength: 0
+    beatIndex: 129.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 41.788193
+    noteLength: 0
+    beatIndex: 129.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 41.86884
+    noteLength: 0
+    beatIndex: 129.7934
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 41.949486
+    noteLength: 0
+    beatIndex: 130.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 42.110775
+    noteLength: 0
+    beatIndex: 130.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 42.272064
+    noteLength: 0
+    beatIndex: 131.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 42.433353
+    noteLength: 0
+    beatIndex: 131.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 42.594646
+    noteLength: 0
+    beatIndex: 132.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 42.594646
+    noteLength: 0
+    beatIndex: 132.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 42.755936
+    noteLength: 0
+    beatIndex: 132.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 42.836582
+    noteLength: 0
+    beatIndex: 132.7934
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 42.917225
+    noteLength: 0
+    beatIndex: 133.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 43.078514
+    noteLength: 0
+    beatIndex: 133.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 43.239807
+    noteLength: 0
+    beatIndex: 134.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 7
+    time: 43.401096
+    noteLength: 0
+    beatIndex: 134.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 43.562386
+    noteLength: 0
+    beatIndex: 135.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 6
+    time: 43.72368
+    noteLength: 0
+    beatIndex: 135.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 43.884968
+    noteLength: 0
+    beatIndex: 136.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 43.884968
+    noteLength: 0.645161
+    beatIndex: 136.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 44.046257
+    noteLength: 0
+    beatIndex: 136.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 44.126904
+    noteLength: 0
+    beatIndex: 136.7934
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 44.207546
+    noteLength: 0
+    beatIndex: 137.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 44.36884
+    noteLength: 0
+    beatIndex: 137.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 44.53013
+    noteLength: 0
+    beatIndex: 138.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 44.691418
+    noteLength: 0
+    beatIndex: 138.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 44.85271
+    noteLength: 0
+    beatIndex: 139.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 45.17529
+    noteLength: 0
+    beatIndex: 140.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 45.17529
+    noteLength: 0
+    beatIndex: 140.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 7
+    time: 45.336582
+    noteLength: 0
+    beatIndex: 140.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 45.49787
+    noteLength: 0
+    beatIndex: 141.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 45.820454
+    noteLength: 0
+    beatIndex: 142.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 45.981743
+    noteLength: 0
+    beatIndex: 142.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 46.143032
+    noteLength: 0
+    beatIndex: 143.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 46.465614
+    noteLength: 0
+    beatIndex: 144.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 46.465614
+    noteLength: 0.645161
+    beatIndex: 144.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 46.626904
+    noteLength: 0
+    beatIndex: 144.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 46.707546
+    noteLength: 0
+    beatIndex: 144.7934
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 46.788193
+    noteLength: 0
+    beatIndex: 145.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 47.110775
+    noteLength: 0
+    beatIndex: 146.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 7
+    time: 47.272064
+    noteLength: 0
+    beatIndex: 146.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 47.433353
+    noteLength: 0
+    beatIndex: 147.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 47.755936
+    noteLength: 0
+    beatIndex: 148.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 47.755936
+    noteLength: 0
+    beatIndex: 148.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 47.917225
+    noteLength: 0
+    beatIndex: 148.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 47.99787
+    noteLength: 0
+    beatIndex: 148.7934
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 48.078514
+    noteLength: 0
+    beatIndex: 149.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 48.239807
+    noteLength: 0
+    beatIndex: 149.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 48.401096
+    noteLength: 0
+    beatIndex: 150.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 48.562386
+    noteLength: 0
+    beatIndex: 150.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 48.72368
+    noteLength: 0
+    beatIndex: 151.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 6
+    time: 48.884968
+    noteLength: 0
+    beatIndex: 151.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 49.046257
+    noteLength: 0
+    beatIndex: 152.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 49.046257
+    noteLength: 0.645161
+    beatIndex: 152.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 7
+    time: 49.207546
+    noteLength: 0
+    beatIndex: 152.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 49.36884
+    noteLength: 0
+    beatIndex: 153.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 49.53013
+    noteLength: 0
+    beatIndex: 153.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 49.691418
+    noteLength: 0
+    beatIndex: 154.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 49.85271
+    noteLength: 0
+    beatIndex: 154.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 50.014
+    noteLength: 0
+    beatIndex: 155.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 50.336582
+    noteLength: 0
+    beatIndex: 156.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 50.336582
+    noteLength: 0
+    beatIndex: 156.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 50.49787
+    noteLength: 0
+    beatIndex: 156.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 50.65916
+    noteLength: 0
+    beatIndex: 157.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 50.820454
+    noteLength: 0
+    beatIndex: 157.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 50.901096
+    noteLength: 0
+    beatIndex: 157.7934
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 50.981743
+    noteLength: 0
+    beatIndex: 158.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 7
+    time: 51.143032
+    noteLength: 0
+    beatIndex: 158.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 51.30432
+    noteLength: 0
+    beatIndex: 159.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 6
+    time: 51.465614
+    noteLength: 0
+    beatIndex: 159.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 51.626904
+    noteLength: 0.645161
+    beatIndex: 160.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 51.788193
+    noteLength: 0
+    beatIndex: 160.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 51.949486
+    noteLength: 0
+    beatIndex: 161.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 52.272064
+    noteLength: 0
+    beatIndex: 162.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 52.433353
+    noteLength: 0
+    beatIndex: 162.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 52.594646
+    noteLength: 0
+    beatIndex: 163.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 6
+    time: 52.755936
+    noteLength: 0
+    beatIndex: 163.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 52.917225
+    noteLength: 0
+    beatIndex: 164.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 52.917225
+    noteLength: 0
+    beatIndex: 164.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 7
+    time: 53.078514
+    noteLength: 0
+    beatIndex: 164.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 53.239807
+    noteLength: 0
+    beatIndex: 165.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 53.401096
+    noteLength: 0
+    beatIndex: 165.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 53.562386
+    noteLength: 0
+    beatIndex: 166.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 53.72368
+    noteLength: 0
+    beatIndex: 166.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 53.884968
+    noteLength: 0
+    beatIndex: 167.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 54.207546
+    noteLength: 0
+    beatIndex: 168.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 5
+    time: 54.207546
+    noteLength: 0.645161
+    beatIndex: 168.0434
+    beatLengthIndex: 2
+  - noteName: 5
+    noteOctave: 4
+    time: 54.288193
+    noteLength: 0
+    beatIndex: 168.2934
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 54.36884
+    noteLength: 0
+    beatIndex: 168.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 54.53013
+    noteLength: 0
+    beatIndex: 169.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 54.85271
+    noteLength: 0
+    beatIndex: 170.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 7
+    time: 55.014
+    noteLength: 0
+    beatIndex: 170.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 55.17529
+    noteLength: 0
+    beatIndex: 171.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 6
+    time: 55.336582
+    noteLength: 0
+    beatIndex: 171.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 55.49787
+    noteLength: 0
+    beatIndex: 172.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 55.65916
+    noteLength: 0
+    beatIndex: 172.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 55.820454
+    noteLength: 0
+    beatIndex: 173.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 56.062386
+    noteLength: 0
+    beatIndex: 173.7934
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 56.143032
+    noteLength: 0
+    beatIndex: 174.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 56.30432
+    noteLength: 0
+    beatIndex: 174.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 56.465614
+    noteLength: 0
+    beatIndex: 175.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 56.626904
+    noteLength: 0
+    beatIndex: 175.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 56.788193
+    noteLength: 0.645161
+    beatIndex: 176.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 7
+    time: 56.949486
+    noteLength: 0
+    beatIndex: 176.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 57.110775
+    noteLength: 0
+    beatIndex: 177.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 57.272064
+    noteLength: 0
+    beatIndex: 177.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 57.433353
+    noteLength: 0
+    beatIndex: 178.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 57.594646
+    noteLength: 0
+    beatIndex: 178.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 57.755936
+    noteLength: 0
+    beatIndex: 179.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 57.917225
+    noteLength: 0
+    beatIndex: 179.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 58.078514
+    noteLength: 0
+    beatIndex: 180.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 58.078514
+    noteLength: 0
+    beatIndex: 180.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 58.239807
+    noteLength: 0
+    beatIndex: 180.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 58.401096
+    noteLength: 0
+    beatIndex: 181.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 58.72368
+    noteLength: 0
+    beatIndex: 182.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 7
+    time: 58.884968
+    noteLength: 0
+    beatIndex: 182.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 59.046257
+    noteLength: 0
+    beatIndex: 183.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 59.207546
+    noteLength: 0
+    beatIndex: 183.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 59.36884
+    noteLength: 0.645161
+    beatIndex: 184.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 59.53013
+    noteLength: 0
+    beatIndex: 184.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 59.691418
+    noteLength: 0
+    beatIndex: 185.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 60.014
+    noteLength: 0
+    beatIndex: 186.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 60.17529
+    noteLength: 0
+    beatIndex: 186.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 60.336582
+    noteLength: 0
+    beatIndex: 187.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 6
+    time: 60.49787
+    noteLength: 0
+    beatIndex: 187.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 60.65916
+    noteLength: 0
+    beatIndex: 188.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 7
+    time: 60.820454
+    noteLength: 0
+    beatIndex: 188.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 60.981743
+    noteLength: 0
+    beatIndex: 189.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 61.143032
+    noteLength: 0
+    beatIndex: 189.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 61.30432
+    noteLength: 0
+    beatIndex: 190.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 61.465614
+    noteLength: 0
+    beatIndex: 190.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 61.626904
+    noteLength: 0
+    beatIndex: 191.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 61.788193
+    noteLength: 0
+    beatIndex: 191.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 61.949486
+    noteLength: 0.645161
+    beatIndex: 192.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 62.110775
+    noteLength: 0
+    beatIndex: 192.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 62.272064
+    noteLength: 0
+    beatIndex: 193.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 62.594646
+    noteLength: 0
+    beatIndex: 194.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 7
+    time: 62.755936
+    noteLength: 0
+    beatIndex: 194.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 62.917225
+    noteLength: 0
+    beatIndex: 195.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 6
+    time: 63.078514
+    noteLength: 0
+    beatIndex: 195.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 63.239807
+    noteLength: 0
+    beatIndex: 196.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 63.401096
+    noteLength: 0
+    beatIndex: 196.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 63.562386
+    noteLength: 0
+    beatIndex: 197.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 63.884968
+    noteLength: 0
+    beatIndex: 198.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 64.04626
+    noteLength: 0
+    beatIndex: 198.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 64.20755
+    noteLength: 0
+    beatIndex: 199.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 6
+    time: 64.368835
+    noteLength: 0
+    beatIndex: 199.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 64.53013
+    noteLength: 0.645161
+    beatIndex: 200.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 7
+    time: 64.69142
+    noteLength: 0
+    beatIndex: 200.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 64.85271
+    noteLength: 0
+    beatIndex: 201.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 65.17529
+    noteLength: 0
+    beatIndex: 202.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 65.33658
+    noteLength: 0
+    beatIndex: 202.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 65.49787
+    noteLength: 0
+    beatIndex: 203.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 6
+    time: 65.659164
+    noteLength: 0
+    beatIndex: 203.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 65.82045
+    noteLength: 0
+    beatIndex: 204.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 65.82045
+    noteLength: 0
+    beatIndex: 204.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 65.98174
+    noteLength: 0
+    beatIndex: 204.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 66.062386
+    noteLength: 0
+    beatIndex: 204.7934
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 66.14303
+    noteLength: 0
+    beatIndex: 205.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 66.465614
+    noteLength: 0
+    beatIndex: 206.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 7
+    time: 66.6269
+    noteLength: 0
+    beatIndex: 206.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 66.78819
+    noteLength: 0
+    beatIndex: 207.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 6
+    time: 66.949486
+    noteLength: 0
+    beatIndex: 207.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 67.11077
+    noteLength: 0.645161
+    beatIndex: 208.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 67.272064
+    noteLength: 0
+    beatIndex: 208.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 67.43336
+    noteLength: 0
+    beatIndex: 209.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 67.59464
+    noteLength: 0
+    beatIndex: 209.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 67.755936
+    noteLength: 0
+    beatIndex: 210.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 67.91723
+    noteLength: 0
+    beatIndex: 210.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 68.078514
+    noteLength: 0
+    beatIndex: 211.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 68.4011
+    noteLength: 0
+    beatIndex: 212.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 7
+    time: 68.562386
+    noteLength: 0
+    beatIndex: 212.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 68.64303
+    noteLength: 0
+    beatIndex: 212.7934
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 68.72368
+    noteLength: 0
+    beatIndex: 213.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 68.88497
+    noteLength: 0
+    beatIndex: 213.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 69.04626
+    noteLength: 0
+    beatIndex: 214.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 69.20755
+    noteLength: 0
+    beatIndex: 214.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 69.368835
+    noteLength: 0
+    beatIndex: 215.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 6
+    time: 69.53013
+    noteLength: 0
+    beatIndex: 215.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 69.69142
+    noteLength: 0.645161
+    beatIndex: 216.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 69.85271
+    noteLength: 0
+    beatIndex: 216.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 70.014
+    noteLength: 0
+    beatIndex: 217.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 70.33658
+    noteLength: 0
+    beatIndex: 218.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 7
+    time: 70.49787
+    noteLength: 0
+    beatIndex: 218.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 70.659164
+    noteLength: 0
+    beatIndex: 219.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 70.82045
+    noteLength: 0
+    beatIndex: 219.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 70.98174
+    noteLength: 0
+    beatIndex: 220.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 70.98174
+    noteLength: 0
+    beatIndex: 220.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 71.14303
+    noteLength: 0
+    beatIndex: 220.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 71.22368
+    noteLength: 0
+    beatIndex: 220.7934
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 71.30432
+    noteLength: 0
+    beatIndex: 221.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 71.465614
+    noteLength: 0
+    beatIndex: 221.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 71.6269
+    noteLength: 0
+    beatIndex: 222.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 71.78819
+    noteLength: 0
+    beatIndex: 222.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 71.949486
+    noteLength: 0
+    beatIndex: 223.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 72.11077
+    noteLength: 0
+    beatIndex: 223.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 72.272064
+    noteLength: 0.645161
+    beatIndex: 224.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 7
+    time: 72.43336
+    noteLength: 0
+    beatIndex: 224.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 72.59464
+    noteLength: 0
+    beatIndex: 225.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 72.755936
+    noteLength: 0
+    beatIndex: 225.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 72.91723
+    noteLength: 0
+    beatIndex: 226.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 73.078514
+    noteLength: 0
+    beatIndex: 226.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 73.23981
+    noteLength: 0
+    beatIndex: 227.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 73.4011
+    noteLength: 0
+    beatIndex: 227.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 73.562386
+    noteLength: 0
+    beatIndex: 228.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 73.72368
+    noteLength: 0
+    beatIndex: 228.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 73.88497
+    noteLength: 0
+    beatIndex: 229.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 74.04626
+    noteLength: 0
+    beatIndex: 229.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 74.20755
+    noteLength: 0
+    beatIndex: 230.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 7
+    time: 74.368835
+    noteLength: 0
+    beatIndex: 230.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 74.53013
+    noteLength: 0
+    beatIndex: 231.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 6
+    time: 74.69142
+    noteLength: 0
+    beatIndex: 231.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 74.85271
+    noteLength: 0.645161
+    beatIndex: 232.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 75.014
+    noteLength: 0
+    beatIndex: 232.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 75.17529
+    noteLength: 0
+    beatIndex: 233.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 75.49787
+    noteLength: 0
+    beatIndex: 234.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 75.659164
+    noteLength: 0
+    beatIndex: 234.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 75.82045
+    noteLength: 0
+    beatIndex: 235.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 6
+    time: 75.98174
+    noteLength: 0
+    beatIndex: 235.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 76.14303
+    noteLength: 0
+    beatIndex: 236.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 7
+    time: 76.30432
+    noteLength: 0
+    beatIndex: 236.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 76.465614
+    noteLength: 0
+    beatIndex: 237.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 76.78819
+    noteLength: 0
+    beatIndex: 238.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 76.949486
+    noteLength: 0
+    beatIndex: 238.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 77.11077
+    noteLength: 0
+    beatIndex: 239.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 77.43336
+    noteLength: 0.645161
+    beatIndex: 240.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 77.59464
+    noteLength: 0
+    beatIndex: 240.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 77.755936
+    noteLength: 0
+    beatIndex: 241.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 78.078514
+    noteLength: 0
+    beatIndex: 242.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 7
+    time: 78.23981
+    noteLength: 0
+    beatIndex: 242.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 78.4011
+    noteLength: 0
+    beatIndex: 243.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 6
+    time: 78.562386
+    noteLength: 0
+    beatIndex: 243.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 78.72368
+    noteLength: 0
+    beatIndex: 244.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 78.88497
+    noteLength: 0
+    beatIndex: 244.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 79.04626
+    noteLength: 0
+    beatIndex: 245.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 79.368835
+    noteLength: 0
+    beatIndex: 246.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 79.53013
+    noteLength: 0
+    beatIndex: 246.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 79.69142
+    noteLength: 0
+    beatIndex: 247.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 6
+    time: 79.85271
+    noteLength: 0
+    beatIndex: 247.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 80.014
+    noteLength: 0.645161
+    beatIndex: 248.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 7
+    time: 80.17529
+    noteLength: 0
+    beatIndex: 248.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 80.33658
+    noteLength: 0
+    beatIndex: 249.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 80.49787
+    noteLength: 0
+    beatIndex: 249.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 80.659164
+    noteLength: 0
+    beatIndex: 250.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 80.82045
+    noteLength: 0
+    beatIndex: 250.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 80.98174
+    noteLength: 0
+    beatIndex: 251.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 81.30432
+    noteLength: 0
+    beatIndex: 252.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 81.465614
+    noteLength: 0
+    beatIndex: 252.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 81.6269
+    noteLength: 0
+    beatIndex: 253.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 81.949486
+    noteLength: 0
+    beatIndex: 254.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 7
+    time: 82.11077
+    noteLength: 0
+    beatIndex: 254.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 82.272064
+    noteLength: 0
+    beatIndex: 255.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 82.43336
+    noteLength: 0
+    beatIndex: 255.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 82.59464
+    noteLength: 0.645161
+    beatIndex: 256.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 82.755936
+    noteLength: 0
+    beatIndex: 256.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 82.91723
+    noteLength: 0
+    beatIndex: 257.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 83.23981
+    noteLength: 0
+    beatIndex: 258.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 83.4011
+    noteLength: 0
+    beatIndex: 258.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 83.562386
+    noteLength: 0
+    beatIndex: 259.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 83.72368
+    noteLength: 0
+    beatIndex: 259.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 83.88497
+    noteLength: 0
+    beatIndex: 260.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 83.88497
+    noteLength: 0
+    beatIndex: 260.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 7
+    time: 84.04626
+    noteLength: 0
+    beatIndex: 260.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 84.20755
+    noteLength: 0
+    beatIndex: 261.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 84.368835
+    noteLength: 0
+    beatIndex: 261.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 84.53013
+    noteLength: 0
+    beatIndex: 262.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 84.69142
+    noteLength: 0
+    beatIndex: 262.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 84.85271
+    noteLength: 0
+    beatIndex: 263.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 6
+    time: 85.014
+    noteLength: 0
+    beatIndex: 263.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 85.17529
+    noteLength: 0.645161
+    beatIndex: 264.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 85.33658
+    noteLength: 0
+    beatIndex: 264.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 85.49787
+    noteLength: 0
+    beatIndex: 265.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 85.659164
+    noteLength: 0
+    beatIndex: 265.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 85.82045
+    noteLength: 0
+    beatIndex: 266.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 7
+    time: 85.98174
+    noteLength: 0
+    beatIndex: 266.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 86.14303
+    noteLength: 0
+    beatIndex: 267.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 86.30432
+    noteLength: 0
+    beatIndex: 267.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 86.465614
+    noteLength: 0
+    beatIndex: 268.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 86.465614
+    noteLength: 0
+    beatIndex: 268.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 86.6269
+    noteLength: 0
+    beatIndex: 268.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 86.78819
+    noteLength: 0
+    beatIndex: 269.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 87.11077
+    noteLength: 0
+    beatIndex: 270.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 87.272064
+    noteLength: 0
+    beatIndex: 270.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 87.43336
+    noteLength: 0
+    beatIndex: 271.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 6
+    time: 87.59464
+    noteLength: 0
+    beatIndex: 271.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 87.755936
+    noteLength: 0
+    beatIndex: 272.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 87.755936
+    noteLength: 0.645161
+    beatIndex: 272.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 7
+    time: 87.91723
+    noteLength: 0
+    beatIndex: 272.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 88.078514
+    noteLength: 0
+    beatIndex: 273.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 88.23981
+    noteLength: 0
+    beatIndex: 273.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 88.4011
+    noteLength: 0
+    beatIndex: 274.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 88.562386
+    noteLength: 0
+    beatIndex: 274.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 88.72368
+    noteLength: 0
+    beatIndex: 275.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 6
+    time: 88.88497
+    noteLength: 0
+    beatIndex: 275.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 89.04626
+    noteLength: 0
+    beatIndex: 276.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 89.20755
+    noteLength: 0
+    beatIndex: 276.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 89.368835
+    noteLength: 0
+    beatIndex: 277.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 89.53013
+    noteLength: 0
+    beatIndex: 277.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 89.69142
+    noteLength: 0
+    beatIndex: 278.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 7
+    time: 89.85271
+    noteLength: 0
+    beatIndex: 278.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 90.014
+    noteLength: 0
+    beatIndex: 279.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 6
+    time: 90.17529
+    noteLength: 0
+    beatIndex: 279.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 90.33658
+    noteLength: 0.645161
+    beatIndex: 280.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 90.49787
+    noteLength: 0
+    beatIndex: 280.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 90.659164
+    noteLength: 0
+    beatIndex: 281.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 90.82045
+    noteLength: 0
+    beatIndex: 281.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 90.98174
+    noteLength: 0
+    beatIndex: 282.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 91.14303
+    noteLength: 0
+    beatIndex: 282.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 91.30432
+    noteLength: 0
+    beatIndex: 283.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 6
+    time: 91.465614
+    noteLength: 0
+    beatIndex: 283.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 91.6269
+    noteLength: 0
+    beatIndex: 284.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 91.6269
+    noteLength: 0
+    beatIndex: 284.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 7
+    time: 91.78819
+    noteLength: 0
+    beatIndex: 284.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 91.949486
+    noteLength: 0
+    beatIndex: 285.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 92.272064
+    noteLength: 0
+    beatIndex: 286.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 92.43336
+    noteLength: 0
+    beatIndex: 286.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 92.59464
+    noteLength: 0
+    beatIndex: 287.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 6
+    time: 92.755936
+    noteLength: 0
+    beatIndex: 287.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 92.91723
+    noteLength: 0
+    beatIndex: 288.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 92.91723
+    noteLength: 0.645161
+    beatIndex: 288.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 93.078514
+    noteLength: 0
+    beatIndex: 288.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 93.23981
+    noteLength: 0
+    beatIndex: 289.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 93.4011
+    noteLength: 0
+    beatIndex: 289.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 93.562386
+    noteLength: 0
+    beatIndex: 290.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 7
+    time: 93.72368
+    noteLength: 0
+    beatIndex: 290.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 93.88497
+    noteLength: 0
+    beatIndex: 291.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 94.20755
+    noteLength: 0
+    beatIndex: 292.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 94.368835
+    noteLength: 0
+    beatIndex: 292.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 94.53013
+    noteLength: 0
+    beatIndex: 293.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 94.69142
+    noteLength: 0
+    beatIndex: 293.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 94.85271
+    noteLength: 0
+    beatIndex: 294.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 95.014
+    noteLength: 0
+    beatIndex: 294.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 95.17529
+    noteLength: 0
+    beatIndex: 295.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 95.33658
+    noteLength: 0
+    beatIndex: 295.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 95.49787
+    noteLength: 0
+    beatIndex: 296.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 95.49787
+    noteLength: 0.645161
+    beatIndex: 296.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 7
+    time: 95.659164
+    noteLength: 0
+    beatIndex: 296.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 95.82045
+    noteLength: 0
+    beatIndex: 297.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 95.98174
+    noteLength: 0
+    beatIndex: 297.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 96.14303
+    noteLength: 0
+    beatIndex: 298.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 96.30432
+    noteLength: 0
+    beatIndex: 298.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 96.465614
+    noteLength: 0
+    beatIndex: 299.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 96.78819
+    noteLength: 0
+    beatIndex: 300.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 96.78819
+    noteLength: 0
+    beatIndex: 300.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 96.949486
+    noteLength: 0
+    beatIndex: 300.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 97.11077
+    noteLength: 0
+    beatIndex: 301.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 97.272064
+    noteLength: 0
+    beatIndex: 301.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 97.43336
+    noteLength: 0
+    beatIndex: 302.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 7
+    time: 97.59464
+    noteLength: 0
+    beatIndex: 302.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 97.755936
+    noteLength: 0
+    beatIndex: 303.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 6
+    time: 97.91723
+    noteLength: 0
+    beatIndex: 303.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 98.078514
+    noteLength: 0
+    beatIndex: 304.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 98.078514
+    noteLength: 0.645161
+    beatIndex: 304.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 98.23981
+    noteLength: 0
+    beatIndex: 304.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 98.4011
+    noteLength: 0
+    beatIndex: 305.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 98.562386
+    noteLength: 0
+    beatIndex: 305.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 98.72368
+    noteLength: 0
+    beatIndex: 306.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 98.88497
+    noteLength: 0
+    beatIndex: 306.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 99.04626
+    noteLength: 0
+    beatIndex: 307.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 99.368835
+    noteLength: 0
+    beatIndex: 308.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 99.368835
+    noteLength: 0
+    beatIndex: 308.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 99.449486
+    noteLength: 0
+    beatIndex: 308.2934
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 7
+    time: 99.53013
+    noteLength: 0
+    beatIndex: 308.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 99.69142
+    noteLength: 0
+    beatIndex: 309.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 99.85271
+    noteLength: 0
+    beatIndex: 309.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 100.014
+    noteLength: 0
+    beatIndex: 310.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 100.17529
+    noteLength: 0
+    beatIndex: 310.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 100.33658
+    noteLength: 0
+    beatIndex: 311.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 6
+    time: 100.49787
+    noteLength: 0
+    beatIndex: 311.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 100.659164
+    noteLength: 0
+    beatIndex: 312.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 100.659164
+    noteLength: 0.645161
+    beatIndex: 312.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 100.82045
+    noteLength: 0
+    beatIndex: 312.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 100.98174
+    noteLength: 0
+    beatIndex: 313.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 101.14303
+    noteLength: 0
+    beatIndex: 313.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 101.30432
+    noteLength: 0
+    beatIndex: 314.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 7
+    time: 101.465614
+    noteLength: 0
+    beatIndex: 314.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 101.6269
+    noteLength: 0
+    beatIndex: 315.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 6
+    time: 101.78819
+    noteLength: 0
+    beatIndex: 315.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 101.949486
+    noteLength: 0
+    beatIndex: 316.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 101.949486
+    noteLength: 0
+    beatIndex: 316.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 102.11077
+    noteLength: 0
+    beatIndex: 316.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 102.272064
+    noteLength: 0
+    beatIndex: 317.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 102.43336
+    noteLength: 0
+    beatIndex: 317.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 102.59464
+    noteLength: 0
+    beatIndex: 318.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 102.755936
+    noteLength: 0
+    beatIndex: 318.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 102.91723
+    noteLength: 0
+    beatIndex: 319.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 103.23981
+    noteLength: 0
+    beatIndex: 320.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 103.23981
+    noteLength: 0.645161
+    beatIndex: 320.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 7
+    time: 103.4011
+    noteLength: 0
+    beatIndex: 320.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 103.562386
+    noteLength: 0
+    beatIndex: 321.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 103.72368
+    noteLength: 0
+    beatIndex: 321.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 103.88497
+    noteLength: 0
+    beatIndex: 322.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 104.04626
+    noteLength: 0
+    beatIndex: 322.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 104.20755
+    noteLength: 0
+    beatIndex: 323.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 6
+    time: 104.368835
+    noteLength: 0
+    beatIndex: 323.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 104.53013
+    noteLength: 0
+    beatIndex: 324.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 104.53013
+    noteLength: 0
+    beatIndex: 324.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 104.69142
+    noteLength: 0
+    beatIndex: 324.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 104.85271
+    noteLength: 0
+    beatIndex: 325.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 105.17529
+    noteLength: 0
+    beatIndex: 326.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 7
+    time: 105.33658
+    noteLength: 0
+    beatIndex: 326.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 105.49787
+    noteLength: 0
+    beatIndex: 327.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 6
+    time: 105.659164
+    noteLength: 0
+    beatIndex: 327.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 105.82045
+    noteLength: 0
+    beatIndex: 328.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 105.82045
+    noteLength: 0.645161
+    beatIndex: 328.0434
+    beatLengthIndex: 2
+  - noteName: 7
+    noteOctave: 4
+    time: 105.9011
+    noteLength: 0
+    beatIndex: 328.2934
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 105.98174
+    noteLength: 0
+    beatIndex: 328.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 106.465614
+    noteLength: 0
+    beatIndex: 330.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 106.6269
+    noteLength: 0
+    beatIndex: 330.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 106.78819
+    noteLength: 0
+    beatIndex: 331.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 107.11077
+    noteLength: 0
+    beatIndex: 332.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 107.11077
+    noteLength: 0
+    beatIndex: 332.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 107.19142
+    noteLength: 0
+    beatIndex: 332.2934
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 7
+    time: 107.272064
+    noteLength: 0
+    beatIndex: 332.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 107.43336
+    noteLength: 0
+    beatIndex: 333.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 107.755936
+    noteLength: 0
+    beatIndex: 334.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 107.91723
+    noteLength: 0
+    beatIndex: 334.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 108.078514
+    noteLength: 0
+    beatIndex: 335.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 6
+    time: 108.23981
+    noteLength: 0
+    beatIndex: 335.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 108.4011
+    noteLength: 0.645161
+    beatIndex: 336.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 108.562386
+    noteLength: 0
+    beatIndex: 336.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 108.72368
+    noteLength: 0
+    beatIndex: 337.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 109.04626
+    noteLength: 0
+    beatIndex: 338.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 7
+    time: 109.20755
+    noteLength: 0
+    beatIndex: 338.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 109.368835
+    noteLength: 0
+    beatIndex: 339.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 109.69142
+    noteLength: 0
+    beatIndex: 340.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 109.85271
+    noteLength: 0
+    beatIndex: 340.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 110.014
+    noteLength: 0
+    beatIndex: 341.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 110.33658
+    noteLength: 0
+    beatIndex: 342.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 110.49787
+    noteLength: 0
+    beatIndex: 342.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 110.659164
+    noteLength: 0
+    beatIndex: 343.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 6
+    time: 110.82045
+    noteLength: 0
+    beatIndex: 343.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 110.98174
+    noteLength: 0
+    beatIndex: 344.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 110.98174
+    noteLength: 0.645161
+    beatIndex: 344.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 7
+    time: 111.14303
+    noteLength: 0
+    beatIndex: 344.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 111.30432
+    noteLength: 0
+    beatIndex: 345.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 111.6269
+    noteLength: 0
+    beatIndex: 346.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 111.78819
+    noteLength: 0
+    beatIndex: 346.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 111.949486
+    noteLength: 0
+    beatIndex: 347.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 112.11077
+    noteLength: 0
+    beatIndex: 347.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 112.272064
+    noteLength: 0
+    beatIndex: 348.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 112.43336
+    noteLength: 0
+    beatIndex: 348.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 112.59464
+    noteLength: 0
+    beatIndex: 349.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 112.91723
+    noteLength: 0
+    beatIndex: 350.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 7
+    time: 113.078514
+    noteLength: 0
+    beatIndex: 350.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 113.23981
+    noteLength: 0
+    beatIndex: 351.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 6
+    time: 113.4011
+    noteLength: 0
+    beatIndex: 351.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 113.562386
+    noteLength: 0.645161
+    beatIndex: 352.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 113.72368
+    noteLength: 0
+    beatIndex: 352.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 113.88497
+    noteLength: 0
+    beatIndex: 353.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 114.20755
+    noteLength: 0
+    beatIndex: 354.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 114.368835
+    noteLength: 0
+    beatIndex: 354.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 114.53013
+    noteLength: 0
+    beatIndex: 355.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 114.85271
+    noteLength: 0
+    beatIndex: 356.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 114.85271
+    noteLength: 0
+    beatIndex: 356.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 7
+    time: 115.014
+    noteLength: 0
+    beatIndex: 356.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 115.17529
+    noteLength: 0
+    beatIndex: 357.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 115.49787
+    noteLength: 0
+    beatIndex: 358.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 115.659164
+    noteLength: 0
+    beatIndex: 358.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 115.82045
+    noteLength: 0
+    beatIndex: 359.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 115.98174
+    noteLength: 0
+    beatIndex: 359.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 116.14303
+    noteLength: 0.645161
+    beatIndex: 360.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 116.30432
+    noteLength: 0
+    beatIndex: 360.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 116.465614
+    noteLength: 0
+    beatIndex: 361.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 116.78819
+    noteLength: 0
+    beatIndex: 362.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 7
+    time: 116.949486
+    noteLength: 0
+    beatIndex: 362.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 117.11077
+    noteLength: 0
+    beatIndex: 363.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 6
+    time: 117.272064
+    noteLength: 0
+    beatIndex: 363.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 117.43336
+    noteLength: 0
+    beatIndex: 364.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 117.59464
+    noteLength: 0
+    beatIndex: 364.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 117.755936
+    noteLength: 0
+    beatIndex: 365.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 118.078514
+    noteLength: 0
+    beatIndex: 366.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 118.23981
+    noteLength: 0
+    beatIndex: 366.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 118.4011
+    noteLength: 0
+    beatIndex: 367.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 118.72368
+    noteLength: 0
+    beatIndex: 368.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 118.72368
+    noteLength: 0.645161
+    beatIndex: 368.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 7
+    time: 118.88497
+    noteLength: 0
+    beatIndex: 368.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 119.04626
+    noteLength: 0
+    beatIndex: 369.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 119.368835
+    noteLength: 0
+    beatIndex: 370.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 119.53013
+    noteLength: 0
+    beatIndex: 370.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 119.69142
+    noteLength: 0
+    beatIndex: 371.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 6
+    time: 119.85271
+    noteLength: 0
+    beatIndex: 371.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 120.014
+    noteLength: 0
+    beatIndex: 372.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 120.17529
+    noteLength: 0
+    beatIndex: 372.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 120.33658
+    noteLength: 0
+    beatIndex: 373.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 120.41723
+    noteLength: 0
+    beatIndex: 373.2934
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 120.659164
+    noteLength: 0
+    beatIndex: 374.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 7
+    time: 120.82045
+    noteLength: 0
+    beatIndex: 374.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 120.98174
+    noteLength: 0
+    beatIndex: 375.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 121.30432
+    noteLength: 0
+    beatIndex: 376.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 5
+    time: 121.30432
+    noteLength: 0.645161
+    beatIndex: 376.0434
+    beatLengthIndex: 2
+  - noteName: 5
+    noteOctave: 4
+    time: 121.465614
+    noteLength: 0
+    beatIndex: 376.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 121.6269
+    noteLength: 0
+    beatIndex: 377.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 121.949486
+    noteLength: 0
+    beatIndex: 378.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 122.11077
+    noteLength: 0
+    beatIndex: 378.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 122.272064
+    noteLength: 0
+    beatIndex: 379.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 6
+    time: 122.43336
+    noteLength: 0
+    beatIndex: 379.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 122.59464
+    noteLength: 0
+    beatIndex: 380.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 7
+    time: 122.755936
+    noteLength: 0
+    beatIndex: 380.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 122.91723
+    noteLength: 0
+    beatIndex: 381.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 123.23981
+    noteLength: 0
+    beatIndex: 382.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 123.4011
+    noteLength: 0
+    beatIndex: 382.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 123.562386
+    noteLength: 0
+    beatIndex: 383.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 123.72368
+    noteLength: 0
+    beatIndex: 383.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 123.88497
+    noteLength: 0
+    beatIndex: 384.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 123.88497
+    noteLength: 0.645161
+    beatIndex: 384.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 124.04626
+    noteLength: 0
+    beatIndex: 384.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 124.20755
+    noteLength: 0
+    beatIndex: 385.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 124.368835
+    noteLength: 0
+    beatIndex: 385.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 124.53013
+    noteLength: 0
+    beatIndex: 386.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 7
+    time: 124.69142
+    noteLength: 0
+    beatIndex: 386.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 124.85271
+    noteLength: 0
+    beatIndex: 387.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 6
+    time: 125.014
+    noteLength: 0
+    beatIndex: 387.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 125.17529
+    noteLength: 0
+    beatIndex: 388.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 125.33658
+    noteLength: 0
+    beatIndex: 388.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 125.49787
+    noteLength: 0
+    beatIndex: 389.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 125.659164
+    noteLength: 0
+    beatIndex: 389.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 125.82045
+    noteLength: 0
+    beatIndex: 390.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 125.98174
+    noteLength: 0
+    beatIndex: 390.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 126.14303
+    noteLength: 0
+    beatIndex: 391.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 126.30432
+    noteLength: 0
+    beatIndex: 391.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 126.465614
+    noteLength: 0.645161
+    beatIndex: 392.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 7
+    time: 126.6269
+    noteLength: 0
+    beatIndex: 392.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 126.78819
+    noteLength: 0
+    beatIndex: 393.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 126.949486
+    noteLength: 0
+    beatIndex: 393.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 127.11077
+    noteLength: 0
+    beatIndex: 394.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 127.272064
+    noteLength: 0
+    beatIndex: 394.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 127.43336
+    noteLength: 0
+    beatIndex: 395.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 6
+    time: 127.59464
+    noteLength: 0
+    beatIndex: 395.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 127.755936
+    noteLength: 0
+    beatIndex: 396.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 127.755936
+    noteLength: 0
+    beatIndex: 396.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 127.91723
+    noteLength: 0
+    beatIndex: 396.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 128.07852
+    noteLength: 0
+    beatIndex: 397.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 128.2398
+    noteLength: 0
+    beatIndex: 397.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 128.4011
+    noteLength: 0
+    beatIndex: 398.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 7
+    time: 128.5624
+    noteLength: 0
+    beatIndex: 398.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 128.72368
+    noteLength: 0
+    beatIndex: 399.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 6
+    time: 128.88496
+    noteLength: 0
+    beatIndex: 399.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 129.04626
+    noteLength: 0
+    beatIndex: 400.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 129.04626
+    noteLength: 0.645161
+    beatIndex: 400.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 129.20755
+    noteLength: 0
+    beatIndex: 400.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 129.36884
+    noteLength: 0
+    beatIndex: 401.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 129.53014
+    noteLength: 0
+    beatIndex: 401.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 129.69142
+    noteLength: 0
+    beatIndex: 402.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 129.8527
+    noteLength: 0
+    beatIndex: 402.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 130.014
+    noteLength: 0
+    beatIndex: 403.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 130.1753
+    noteLength: 0
+    beatIndex: 403.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 130.33658
+    noteLength: 0
+    beatIndex: 404.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 130.33658
+    noteLength: 0
+    beatIndex: 404.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 7
+    time: 130.49786
+    noteLength: 0
+    beatIndex: 404.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 130.65916
+    noteLength: 0
+    beatIndex: 405.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 130.82045
+    noteLength: 0
+    beatIndex: 405.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 130.98174
+    noteLength: 0
+    beatIndex: 406.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 131.14304
+    noteLength: 0
+    beatIndex: 406.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 131.30432
+    noteLength: 0
+    beatIndex: 407.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 6
+    time: 131.4656
+    noteLength: 0
+    beatIndex: 407.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 131.6269
+    noteLength: 0
+    beatIndex: 408.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 131.6269
+    noteLength: 0.645161
+    beatIndex: 408.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 131.7882
+    noteLength: 0
+    beatIndex: 408.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 131.94948
+    noteLength: 0
+    beatIndex: 409.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 132.27206
+    noteLength: 0
+    beatIndex: 410.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 7
+    time: 132.43335
+    noteLength: 0
+    beatIndex: 410.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 132.59465
+    noteLength: 0
+    beatIndex: 411.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 132.91722
+    noteLength: 0
+    beatIndex: 412.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 133.07852
+    noteLength: 0
+    beatIndex: 412.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 133.2398
+    noteLength: 0
+    beatIndex: 413.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 133.5624
+    noteLength: 0
+    beatIndex: 414.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 133.72368
+    noteLength: 0
+    beatIndex: 414.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 133.88496
+    noteLength: 0
+    beatIndex: 415.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 6
+    time: 134.04626
+    noteLength: 0
+    beatIndex: 415.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 134.20755
+    noteLength: 0.645161
+    beatIndex: 416.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 7
+    time: 134.36884
+    noteLength: 0
+    beatIndex: 416.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 134.53014
+    noteLength: 0
+    beatIndex: 417.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 134.8527
+    noteLength: 0
+    beatIndex: 418.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 135.014
+    noteLength: 0
+    beatIndex: 418.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 135.1753
+    noteLength: 0
+    beatIndex: 419.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 135.49786
+    noteLength: 0
+    beatIndex: 420.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 135.49786
+    noteLength: 0
+    beatIndex: 420.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 135.65916
+    noteLength: 0
+    beatIndex: 420.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 135.82045
+    noteLength: 0
+    beatIndex: 421.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 135.98174
+    noteLength: 0
+    beatIndex: 421.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 136.14304
+    noteLength: 0
+    beatIndex: 422.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 7
+    time: 136.30432
+    noteLength: 0
+    beatIndex: 422.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 136.4656
+    noteLength: 0
+    beatIndex: 423.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 6
+    time: 136.6269
+    noteLength: 0
+    beatIndex: 423.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 136.7882
+    noteLength: 0.645161
+    beatIndex: 424.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 136.94948
+    noteLength: 0
+    beatIndex: 424.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 137.11078
+    noteLength: 0
+    beatIndex: 425.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 137.27206
+    noteLength: 0
+    beatIndex: 425.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 137.43335
+    noteLength: 0
+    beatIndex: 426.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 137.59465
+    noteLength: 0
+    beatIndex: 426.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 137.75594
+    noteLength: 0
+    beatIndex: 427.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 6
+    time: 137.91722
+    noteLength: 0
+    beatIndex: 427.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 138.07852
+    noteLength: 0
+    beatIndex: 428.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 7
+    time: 138.2398
+    noteLength: 0
+    beatIndex: 428.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 138.4011
+    noteLength: 0
+    beatIndex: 429.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 138.5624
+    noteLength: 0
+    beatIndex: 429.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 138.72368
+    noteLength: 0
+    beatIndex: 430.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 138.88496
+    noteLength: 0
+    beatIndex: 430.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 139.04626
+    noteLength: 0
+    beatIndex: 431.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 139.36884
+    noteLength: 0
+    beatIndex: 432.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 139.36884
+    noteLength: 0.645161
+    beatIndex: 432.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 139.53014
+    noteLength: 0
+    beatIndex: 432.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 139.69142
+    noteLength: 0
+    beatIndex: 433.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 139.8527
+    noteLength: 0
+    beatIndex: 433.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 140.014
+    noteLength: 0
+    beatIndex: 434.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 7
+    time: 140.1753
+    noteLength: 0
+    beatIndex: 434.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 140.33658
+    noteLength: 0
+    beatIndex: 435.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 140.65916
+    noteLength: 0
+    beatIndex: 436.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 140.82045
+    noteLength: 0
+    beatIndex: 436.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 140.98174
+    noteLength: 0
+    beatIndex: 437.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 141.30432
+    noteLength: 0
+    beatIndex: 438.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 141.4656
+    noteLength: 0
+    beatIndex: 438.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 141.6269
+    noteLength: 0
+    beatIndex: 439.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 141.94948
+    noteLength: 0
+    beatIndex: 440.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 5
+    time: 141.94948
+    noteLength: 0.645161
+    beatIndex: 440.0434
+    beatLengthIndex: 2
+  - noteName: 5
+    noteOctave: 7
+    time: 142.11078
+    noteLength: 0
+    beatIndex: 440.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 142.27206
+    noteLength: 0
+    beatIndex: 441.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 142.43335
+    noteLength: 0
+    beatIndex: 441.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 142.59465
+    noteLength: 0
+    beatIndex: 442.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 142.75594
+    noteLength: 0
+    beatIndex: 442.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 142.91722
+    noteLength: 0
+    beatIndex: 443.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 143.2398
+    noteLength: 0
+    beatIndex: 444.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 143.4011
+    noteLength: 0
+    beatIndex: 444.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 143.5624
+    noteLength: 0
+    beatIndex: 445.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 143.88496
+    noteLength: 0
+    beatIndex: 446.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 7
+    time: 144.04626
+    noteLength: 0
+    beatIndex: 446.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 144.20755
+    noteLength: 0
+    beatIndex: 447.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 6
+    time: 144.36884
+    noteLength: 0
+    beatIndex: 447.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 144.53014
+    noteLength: 0.645161
+    beatIndex: 448.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 144.69142
+    noteLength: 0
+    beatIndex: 448.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 144.8527
+    noteLength: 0
+    beatIndex: 449.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 145.014
+    noteLength: 0
+    beatIndex: 449.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 145.1753
+    noteLength: 0
+    beatIndex: 450.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 145.33658
+    noteLength: 0
+    beatIndex: 450.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 145.49786
+    noteLength: 0
+    beatIndex: 451.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 145.82045
+    noteLength: 0
+    beatIndex: 452.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 145.82045
+    noteLength: 0
+    beatIndex: 452.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 7
+    time: 145.98174
+    noteLength: 0
+    beatIndex: 452.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 146.14304
+    noteLength: 0
+    beatIndex: 453.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 146.30432
+    noteLength: 0
+    beatIndex: 453.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 146.4656
+    noteLength: 0
+    beatIndex: 454.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 146.6269
+    noteLength: 0
+    beatIndex: 454.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 146.7882
+    noteLength: 0
+    beatIndex: 455.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 5
+    time: 147.11078
+    noteLength: 0.645161
+    beatIndex: 456.0434
+    beatLengthIndex: 2
+  - noteName: 5
+    noteOctave: 4
+    time: 147.27206
+    noteLength: 0
+    beatIndex: 456.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 147.43335
+    noteLength: 0
+    beatIndex: 457.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 147.59465
+    noteLength: 0
+    beatIndex: 457.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 147.75594
+    noteLength: 0
+    beatIndex: 458.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 7
+    time: 147.91722
+    noteLength: 0
+    beatIndex: 458.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 148.07852
+    noteLength: 0
+    beatIndex: 459.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 6
+    time: 148.2398
+    noteLength: 0
+    beatIndex: 459.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 148.4011
+    noteLength: 0
+    beatIndex: 460.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 148.4011
+    noteLength: 0
+    beatIndex: 460.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 148.5624
+    noteLength: 0
+    beatIndex: 460.5434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 148.72368
+    noteLength: 0
+    beatIndex: 461.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 148.88496
+    noteLength: 0
+    beatIndex: 461.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 148.9656
+    noteLength: 0
+    beatIndex: 461.7934
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 149.04626
+    noteLength: 0
+    beatIndex: 462.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 149.20755
+    noteLength: 0
+    beatIndex: 462.5434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 4
+    time: 149.36884
+    noteLength: 0
+    beatIndex: 463.0434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 149.69142
+    noteLength: 0
+    beatIndex: 464.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 5
+    time: 149.69142
+    noteLength: 0.645161
+    beatIndex: 464.0434
+    beatLengthIndex: 2
+  - noteName: 4
+    noteOctave: 4
+    time: 149.77206
+    noteLength: 0
+    beatIndex: 464.2934
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 7
+    time: 149.8527
+    noteLength: 0
+    beatIndex: 464.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 150.014
+    noteLength: 0
+    beatIndex: 465.0434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 150.09465
+    noteLength: 0
+    beatIndex: 465.2934
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 150.1753
+    noteLength: 0
+    beatIndex: 465.5434
+    beatLengthIndex: 0
+  - noteName: 2
+    noteOctave: 4
+    time: 150.33658
+    noteLength: 0
+    beatIndex: 466.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 150.49786
+    noteLength: 0
+    beatIndex: 466.5434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 150.65916
+    noteLength: 0
+    beatIndex: 467.0434
+    beatLengthIndex: 0
+  - noteName: 7
+    noteOctave: 6
+    time: 150.82045
+    noteLength: 0
+    beatIndex: 467.5434
+    beatLengthIndex: 0
+  - noteName: 0
+    noteOctave: 4
+    time: 150.98174
+    noteLength: 0
+    beatIndex: 468.0434
+    beatLengthIndex: 0
+  - noteName: 5
+    noteOctave: 4
+    time: 150.98174
+    noteLength: 0
+    beatIndex: 468.0434
+    beatLengthIndex: 0
+  - noteName: 4
+    noteOctave: 4
+    time: 151.0624
+    noteLength: 0
+    beatIndex: 468.2934
+    beatLengthIndex: 0
+  useGenerator: 0
+  runtimeGenerate: 0
+  generator: {fileID: 0}
+  onsetSensitivity: 1
+  onsetData: []
+  onsetMin: 0
+  onsetMax: 0

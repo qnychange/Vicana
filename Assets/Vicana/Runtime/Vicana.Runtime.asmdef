@@ -1,0 +1,5 @@
+{
+  "name": "Vicana.Runtime",
+  "references": ["com.bennykok.rgs.runtime", "Unity.TextMeshPro", "UnityEngine.UI"],
+  "autoReferenced": true
+}

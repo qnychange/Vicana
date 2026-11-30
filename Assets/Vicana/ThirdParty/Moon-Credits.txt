@@ -1,0 +1,11 @@
+Moon icon by Lorc, Game-icons.net
+Source: https://game-icons.net/1x1/lorc/moon.html
+Original PNG: https://game-icons.net/icons/ffffff/000000/1x1/lorc/moon.png
+Original vector: https://game-icons.net/icons/ffffff/000000/1x1/lorc/moon.svg
+License: Creative Commons Attribution 3.0 Unported
+https://creativecommons.org/licenses/by/3.0/
+
+The downloaded MoonIcon.png is unchanged and is used for desktop and legacy Android icons.
+Adaptive Android layers were rendered from Lorc's original vector: the white moon
+is centered and scaled into the adaptive safe area on a transparent foreground,
+with a separate black background. No AI-generated imagery is used.
